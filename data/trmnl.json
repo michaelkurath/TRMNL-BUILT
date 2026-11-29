@@ -490,6 +490,47 @@
           "url": "https://www.ivs.admin.ch/images/dienstleistungen/downloads/kantonshefte/PDF/gr_kantonsheft.pdf"
         }
       ]
+    },
+    {
+      "id": "centre-pompidou",
+      "name": "Centre Pompidou",
+      "location": "Paris, France",
+      "year": 1977,
+      "caption": "Cast-steel rocker arms carried the floor beams from outside, keeping the interiors open.",
+      "detail": "The steel frame was finished on 20 June 1975. Inaugurated 31 January 1977, the Centre opened to the public on 2 February.",
+      "image_alt": "Artistic reconstruction of Centre Pompidou steelwork assembly, with a cast gerberette pivoting at a round column, an outer tension rod and workers at the inner beam bearing.",
+      "artwork": {
+        "landscape": "assets/exhibits/centre-pompidou-frame-landscape.jpg",
+        "portrait": "assets/exhibits/centre-pompidou-frame-portrait.jpg",
+        "wide": "assets/exhibits/centre-pompidou-wide.jpg",
+        "standard": "assets/exhibits/centre-pompidou-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Centre Pompidou · Cast-steel gerberettes, tension rods and open floors",
+          "url": "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/architectural-secrets-the-centre-pompidous-metallic-exoskeleton"
+        },
+        {
+          "name": "Arup · Traces of Peter Rice, Centre Pompidou casting and fracture testing",
+          "url": "https://arupcollection.com/publications/TracesOfPeterRiceArupPhase2_2012.pdf"
+        },
+        {
+          "name": "Fondazione Renzo Piano · Completed project, 1972–1977 construction and archive drawings",
+          "url": "https://fondazionerenzopiano.org/en/project/centre-georges-pompidou/"
+        },
+        {
+          "name": "Centre Pompidou · 19 January 1984 press dossier, chronology pp. 109–110: steel completion, inauguration and public opening",
+          "url": "https://www.centrepompidou.fr/media/document/bf/0f/bf0f6bf6816697213f2dc44a09737e7a/normal.pdf"
+        },
+        {
+          "name": "Centre Pompidou · Structure and modules: gerberette geometry, rods and erection sequence",
+          "url": "https://www.centrepompidou.fr/fr/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/larchitecture-du-centre-pompidou/structure-et-modules"
+        },
+        {
+          "name": "RSHP · Project construction: cast-steel rocker beams, outer tension member and inner lattice beam",
+          "url": "https://rshp.com/projects/culture-and-leisure/centre-pompidou/"
+        }
+      ]
     }
   ]
 }

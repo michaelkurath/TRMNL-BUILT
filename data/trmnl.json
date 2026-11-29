@@ -449,6 +449,47 @@
           "url": "https://www.victorianweb.org/victorian/history/1851/construction/11.html"
         }
       ]
+    },
+    {
+      "id": "landwasser-viaduct",
+      "name": "Landwasser Viaduct",
+      "location": "Filisur, Graubünden, Switzerland",
+      "year": 1902,
+      "caption": "Electric winches lifted stone from crane bridges carried by iron towers inside the piers.",
+      "detail": "The three tallest piers needed no external scaffold towers. Completed October 1902; regular railway service began on 1 July 1903.",
+      "image_alt": "Artistic reconstruction of Landwasser Viaduct pier construction, with iron towers projecting from masonry and lattice crane bridges carrying a suspended stone load.",
+      "artwork": {
+        "landscape": "assets/exhibits/landwasser-viaduct-frame-landscape.jpg",
+        "portrait": "assets/exhibits/landwasser-viaduct-frame-portrait.jpg",
+        "wide": "assets/exhibits/landwasser-viaduct-wide.jpg",
+        "standard": "assets/exhibits/landwasser-viaduct-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Rhätische Bahn · 1901–1902 construction and embedded lifting frames",
+          "url": "https://www.rhb.ch/de/aktuelles/blog/fakten-landwasserviadukt/"
+        },
+        {
+          "name": "Rhätische Bahn · Detailed pier construction and October 1902 completion",
+          "url": "https://www.rhb.ch/rm/aktuelles/blog/weltbekannt-der-landwasserviadukt/"
+        },
+        {
+          "name": "World Heritage Experience Switzerland · Iron frames, electric cranes and completed viaduct",
+          "url": "https://unsererbe.ch/poi/der-landwasserviadukt"
+        },
+        {
+          "name": "Rhätische Bahn · 12 May 2009 engineering account: embedded iron towers, lifting crane bridges and electric winch",
+          "url": "https://www.rhb.ch/fileadmin/user_upload/redaktion/Ueber_die_RhB/Medien/Dokumente/Medienmitteilungen/Medienmitteilungen_2009/2009.05.12_Landwasser_12.5.__nach_Enthuellung__VS.pdf"
+        },
+        {
+          "name": "Rhätische Bahn · May 2009 fact sheet: October 1902 bridge completion and 1 July 1903 regular line operation",
+          "url": "https://www.rhb.ch/fileadmin/user_upload/redaktion/Ueber_die_RhB/Medien/Dokumente/Medienmitteilungen/Medienmitteilungen_2009/2009.05.12_Landwasser_FS_0509.pdf"
+        },
+        {
+          "name": "Swiss Federal Roads Office, IVS · Graubünden booklet: embedded towers, lattice crane bridges and separate arch centering",
+          "url": "https://www.ivs.admin.ch/images/dienstleistungen/downloads/kantonshefte/PDF/gr_kantonsheft.pdf"
+        }
+      ]
     }
   ]
 }

@@ -33,42 +33,6 @@
       ]
     },
     {
-      "id": "landwasser-viaduct",
-      "name": "Landwasser Viaduct",
-      "location": "Filisur, Graubünden, Switzerland",
-      "year": 1902,
-      "story": "The three tallest masonry piers rose without external scaffold towers. Iron frames were embedded in the piers and raised with the work; cross beams between them carried electric lifting cranes that delivered stone to the growing pier tops. The completed limestone viaduct was finished in October 1902. This year denotes bridge completion, not the later opening of railway service.",
-      "art_direction": "Depict the tall piers under construction in 1901–1902, with embedded iron frames projecting above masonry and cross beams carrying the electric lifting equipment. Use owner archive photographs and contemporary drawings to establish the exact geometry before artwork. Show the curved alignment toward the rock-face tunnel, five piers and eventual six arches only at a stage supported by records. The no-external-scaffolding claim applies to the tall piers: any arches under construction must have historically supported centering. Keep the cranes and a lifted stone load legible at wall distance and in grayscale, with quiet upper-right space in independently composed Frame orientations. Do not draw modern tower cranes or a completed train running through unfinished arches. Confirm the line-opening and first-service milestones separately before final live copy.",
-      "rating": {
-        "recognition": 4,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 4,
-        "total": 23
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "Rhätische Bahn · 1901–1902 construction and embedded lifting frames",
-          "url": "https://www.rhb.ch/de/aktuelles/blog/fakten-landwasserviadukt/"
-        },
-        {
-          "name": "Rhätische Bahn · Detailed pier construction and October 1902 completion",
-          "url": "https://www.rhb.ch/rm/aktuelles/blog/weltbekannt-der-landwasserviadukt/"
-        },
-        {
-          "name": "World Heritage Experience Switzerland · Iron frames, electric cranes and completed viaduct",
-          "url": "https://unsererbe.ch/poi/der-landwasserviadukt"
-        }
-      ]
-    },
-    {
       "id": "centre-pompidou",
       "name": "Centre Pompidou",
       "location": "Paris, France",
@@ -105,6 +69,42 @@
         {
           "name": "Centre Pompidou · 19 January 1984 press dossier, chronology pp. 109–110: steel completion, inauguration and public opening",
           "url": "https://www.centrepompidou.fr/media/document/bf/0f/bf0f6bf6816697213f2dc44a09737e7a/normal.pdf"
+        }
+      ]
+    },
+    {
+      "id": "brooklyn-bridge",
+      "name": "Brooklyn Bridge",
+      "location": "New York City, United States",
+      "year": 1883,
+      "story": "Compressed air kept river water out of bottomless timber caissons so crews could excavate beneath the bridge towers. As masonry accumulated above, the caissons sank; the Brooklyn foundation reached bedrock, while work on the deeper Manhattan side stopped in compact sand and gravel. This was dangerous work, with decompression sickness affecting workers. The bridge was completed in 1883 and opened on 24 May 1883. This construction story concerns underwater foundations, distinct from cable-spinning exhibits and from a general bridge-history story.",
+      "art_direction": "Create an explicitly interpretive cutaway of the Brooklyn-side caisson during sinking in 1870–1871: thick timber roof, iron-shod cutting edges, pressurized excavation chamber, access airlocks, supply shafts and water shafts for spoil removal, with masonry loading above. Use NPS nomination details and Municipal Archives drawings to verify dimensions, compartments, shafts and period lifting machinery before illustration. Show workers removing sediment below the cutting edge and keep the air/water boundary physically plausible; do not put both foundations on bedrock or show the finished bridge above an early caisson. Make chamber, cutting edge and increasing masonry load readable at wall distance and in grayscale; compose Frame orientations separately with quiet upper-right caption areas. Retain the human cost without suggesting that compressed-air work was safe.",
+      "rating": {
+        "recognition": 5,
+        "visual_strength": 5,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 4,
+        "total": 24
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "National Park Service · Brooklyn Bridge National Historic Landmark nomination: pneumatic caisson construction and distinct foundation conditions",
+          "url": "https://npgallery.nps.gov/GetAsset/763eefb2-3e0e-44e3-be5e-c7bdd9608e7b/"
+        },
+        {
+          "name": "NYC Department of Transportation · Completed bridge and opening on 24 May 1883",
+          "url": "https://www.nyc.gov/html/dot/html/pr2024/new-phase-public-space-the-arches.shtml"
+        },
+        {
+          "name": "Historic American Engineering Record NY-18, Library of Congress · 1869–1883 construction, caisson depths and completed structure",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1234/data/ny1234data.pdf"
         }
       ]
     }

@@ -33,46 +33,6 @@
       ]
     },
     {
-      "id": "centre-pompidou",
-      "name": "Centre Pompidou",
-      "location": "Paris, France",
-      "year": 1977,
-      "story": "Cast-steel gerberettes pivoted at the exterior columns and supported the long-span floor beams, working with exterior tension rods to keep the exhibition floors open. Peter Rice chose cast steel for these sculptural connectors; after an initial test failure, specialist heat treatment helped resolve the fracture problem. The completed building dates to 1977. The owner’s chronology separately records completion of the steel frame on 20 June 1975, inauguration on 31 January 1977 and opening to the public on 2 February 1977.",
-      "art_direction": "Reconstruct installation of one cast-steel gerberette around 1974–1975. Make the pinned column connection, beam bearing and outboard tension-rod connection legible, with repeated exposed portal frames behind. Use owner archive photographs, the architect’s drawings and the Arup collection to establish the actual casting profile, erection sequence, sling arrangement and crane type before artwork. Distinguish cast-steel arms from welded girders; do not show the original rejected competition truss detail as built. Compose landscape and portrait independently, retain quiet upper-right caption areas and preserve connector silhouettes in grayscale. This construction angle concerns casting, testing and structural load transfer, distinct from a general museum or closure story in any sibling recipe.",
-      "rating": {
-        "recognition": 4,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 24
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "Centre Pompidou · Cast-steel gerberettes, tension rods and open floors",
-          "url": "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/architectural-secrets-the-centre-pompidous-metallic-exoskeleton"
-        },
-        {
-          "name": "Arup · Traces of Peter Rice, Centre Pompidou casting and fracture testing",
-          "url": "https://arupcollection.com/publications/TracesOfPeterRiceArupPhase2_2012.pdf"
-        },
-        {
-          "name": "Fondazione Renzo Piano · Completed project, 1972–1977 construction and archive drawings",
-          "url": "https://fondazionerenzopiano.org/en/project/centre-georges-pompidou/"
-        },
-        {
-          "name": "Centre Pompidou · 19 January 1984 press dossier, chronology pp. 109–110: steel completion, inauguration and public opening",
-          "url": "https://www.centrepompidou.fr/media/document/bf/0f/bf0f6bf6816697213f2dc44a09737e7a/normal.pdf"
-        }
-      ]
-    },
-    {
       "id": "brooklyn-bridge",
       "name": "Brooklyn Bridge",
       "location": "New York City, United States",
@@ -105,6 +65,46 @@
         {
           "name": "Historic American Engineering Record NY-18, Library of Congress · 1869–1883 construction, caisson depths and completed structure",
           "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1234/data/ny1234data.pdf"
+        }
+      ]
+    },
+    {
+      "id": "habitat-67",
+      "name": "Habitat 67",
+      "location": "Montréal, Québec, Canada",
+      "year": 1970,
+      "story": "A nearby site factory cast concrete box modules and fitted interior components before cranes lifted and stacked them; post-tensioning and other structural connections tied the stepped residential complex together. Habitat 67 was partially occupied and open to exhibition visitors during Expo 67 in April 1967. Québec’s heritage register and Montréal’s municipal history both identify the final northern section as completed in 1970; this entry’s year denotes that completion, not the Expo debut. The architect archive uses 1967 for the landmark project date. Avoid an unqualified module count because the architect and heritage register count them differently.",
+      "art_direction": "Show a precast concrete box module leaving the site factory or being lowered into the stepped residential assembly, with installed windows and a clear temporary lifting frame. Before artwork, use Safdie/McGill construction photographs and contemporary project drawings to establish the module geometry, lifting points, crane type and the built reduced scheme. Distinguish the realised complex from the much larger original proposal; do not stack arbitrary unsupported cubes. Make module repetition, fit-out before lifting and connection work legible at wall distance and in grayscale. Compose Frame orientations independently with quiet upper-right areas. Any future live copy must retain the distinction between partial Expo occupancy in 1967 and the last section completed in 1970.",
+      "rating": {
+        "recognition": 4,
+        "visual_strength": 5,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 5,
+        "total": 24
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "Safdie Architects · Habitat 67: factory-made box modules, crane stacking and post-tensioning",
+          "url": "https://www.safdiearchitects.com/projects/habitat-67"
+        },
+        {
+          "name": "Québec cultural heritage register · Fabrication sequence, partial Expo occupancy and final section completed in 1970",
+          "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=98890&methode=consulter&type=bien"
+        },
+        {
+          "name": "Ville de Montréal, MEM · Expo visitors in 1967 and northern section completed in 1970",
+          "url": "https://ville.montreal.qc.ca/memoiresdesmontrealais/expo-67-habitat-67"
+        },
+        {
+          "name": "McGill, Moshe Safdie Archive · Built scheme, construction images, module diagrams and 1967 project date",
+          "url": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1"
         }
       ]
     }

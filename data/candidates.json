@@ -69,19 +69,19 @@
       ]
     },
     {
-      "id": "habitat-67",
-      "name": "Habitat 67",
-      "location": "Montréal, Québec, Canada",
-      "year": 1970,
-      "story": "A nearby site factory cast concrete box modules and fitted interior components before cranes lifted and stacked them; post-tensioning and other structural connections tied the stepped residential complex together. Habitat 67 was partially occupied and open to exhibition visitors during Expo 67 in April 1967. Québec’s heritage register and Montréal’s municipal history both identify the final northern section as completed in 1970; this entry’s year denotes that completion, not the Expo debut. The architect archive uses 1967 for the landmark project date. Avoid an unqualified module count because the architect and heritage register count them differently.",
-      "art_direction": "Show a precast concrete box module leaving the site factory or being lowered into the stepped residential assembly, with installed windows and a clear temporary lifting frame. Before artwork, use Safdie/McGill construction photographs and contemporary project drawings to establish the module geometry, lifting points, crane type and the built reduced scheme. Distinguish the realised complex from the much larger original proposal; do not stack arbitrary unsupported cubes. Make module repetition, fit-out before lifting and connection work legible at wall distance and in grayscale. Compose Frame orientations independently with quiet upper-right areas. Any future live copy must retain the distinction between partial Expo occupancy in 1967 and the last section completed in 1970.",
+      "id": "thames-tunnel",
+      "name": "Thames Tunnel",
+      "location": "Rotherhithe–Wapping, London, United Kingdom",
+      "year": 1843,
+      "story": "Brunel’s rectangular tunnelling shield supported the unstable face while miners removed individual poling boards to excavate small sections; propelling screws advanced the frames and brickwork followed behind. The completed tunnel opened to pedestrians on 25 March 1843, after earlier construction-site visits. It was later adapted for rail traffic, with the first steam train running through on 7 December 1869. This hand-excavated shield story differs from the live Gotthard tunnel-boring-machine exhibit and from a general survival or visitor-attraction account.",
+      "art_direction": "Create an explicitly interpretive cutaway showing one rectangular iron shield frame with three working levels at the face, individually supported poling boards, hand excavation, propelling screws and bricklayers lining the new length behind. Consult Brunel Museum watercolours, including the resident engineer’s frame drawings, and distinguish the early presentation design from the shield actually used at the chosen construction date. Verify temporary staging, tools, ground conditions and the twin brick arch geometry before artwork. No rotating cutterhead, circular Greathead shield, modern hydraulic TBM or railway during the original excavation scene. Make supported face versus freshly lined tunnel legible at wall distance and in grayscale; compose Frame orientations separately with quiet upper-right areas. Record the hazardous working conditions without implying that the shield eliminated flooding.",
       "rating": {
-        "recognition": 4,
+        "recognition": 3,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 5,
-        "total": 24
+        "total": 23
       },
       "review": {
         "fact_check": true,
@@ -91,20 +91,20 @@
       },
       "sources": [
         {
-          "name": "Safdie Architects · Habitat 67: factory-made box modules, crane stacking and post-tensioning",
-          "url": "https://www.safdiearchitects.com/projects/habitat-67"
+          "name": "Brunel Museum · Tunnel and shield watercolour: propelling screws, individual poling boards and following brickwork",
+          "url": "https://thebrunelmuseum.com/collection/section-of-the-tunnel-shield-and-movable-stage/"
         },
         {
-          "name": "Québec cultural heritage register · Fabrication sequence, partial Expo occupancy and final section completed in 1970",
-          "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=98890&methode=consulter&type=bien"
+          "name": "Brunel Museum · Thames Tunnel archive: supported face, twelve shield frames and three working levels",
+          "url": "https://thebrunelmuseum.com/online/thames-tunnel-archive/"
         },
         {
-          "name": "Ville de Montréal, MEM · Expo visitors in 1967 and northern section completed in 1970",
-          "url": "https://ville.montreal.qc.ca/memoiresdesmontrealais/expo-67-habitat-67"
+          "name": "Science Museum Group · Completed tunnel, pedestrian opening 25 March 1843 and first steam train 7 December 1869",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24782"
         },
         {
-          "name": "McGill, Moshe Safdie Archive · Built scheme, construction images, module diagrams and 1967 project date",
-          "url": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1"
+          "name": "London Museum · Completed tunnel and shield construction, 1825–1843",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-95369/interior-of-the-thames-tunnel/"
         }
       ]
     }

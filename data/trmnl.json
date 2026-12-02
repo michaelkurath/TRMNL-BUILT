@@ -531,6 +531,39 @@
           "url": "https://rshp.com/projects/culture-and-leisure/centre-pompidou/"
         }
       ]
+    },
+    {
+      "id": "habitat-67",
+      "name": "Habitat 67",
+      "location": "Montréal, Québec, Canada",
+      "year": 1970,
+      "caption": "Concrete boxes were fitted out in a site factory, then craned into a stepped structure.",
+      "detail": "Post-tensioning linked the modules. Partly occupied for Expo 67 in April 1967; the final northern section was completed in 1970.",
+      "image_alt": "Artistic reconstruction of Habitat 67 assembly, with an open-topped concrete box and fitted window suspended from a steel lifting frame beside stepped modules.",
+      "artwork": {
+        "landscape": "assets/exhibits/habitat-67-frame-landscape.jpg",
+        "portrait": "assets/exhibits/habitat-67-frame-portrait.jpg",
+        "wide": "assets/exhibits/habitat-67-wide.jpg",
+        "standard": "assets/exhibits/habitat-67-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Safdie Architects · Habitat 67: factory-made box modules, crane stacking and post-tensioning",
+          "url": "https://www.safdiearchitects.com/projects/habitat-67"
+        },
+        {
+          "name": "Québec cultural heritage register · Fabrication sequence, partial Expo occupancy and final section completed in 1970",
+          "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=98890&methode=consulter&type=bien"
+        },
+        {
+          "name": "Ville de Montréal, MEM · Expo visitors in 1967 and northern section completed in 1970",
+          "url": "https://ville.montreal.qc.ca/memoiresdesmontrealais/expo-67-habitat-67"
+        },
+        {
+          "name": "McGill, Moshe Safdie Archive · Built scheme, construction images, module diagrams and 1967 project date",
+          "url": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1"
+        }
+      ]
     }
   ]
 }

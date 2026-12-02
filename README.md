@@ -31,6 +31,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Crystal Palace, Hyde Park | Rolling glazing wagons along the roof gutters |
 | Landwasser Viaduct | Raising masonry piers with embedded lifting towers |
 | Centre Pompidou | Supporting open floors with cast-steel rocker arms |
+| Habitat 67 | Factory-fitting concrete boxes before crane assembly |
 
 ## Install BUILT
 

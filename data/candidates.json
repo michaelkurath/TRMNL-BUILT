@@ -33,42 +33,6 @@
       ]
     },
     {
-      "id": "brooklyn-bridge",
-      "name": "Brooklyn Bridge",
-      "location": "New York City, United States",
-      "year": 1883,
-      "story": "Compressed air kept river water out of bottomless timber caissons so crews could excavate beneath the bridge towers. As masonry accumulated above, the caissons sank; the Brooklyn foundation reached bedrock, while work on the deeper Manhattan side stopped in compact sand and gravel. This was dangerous work, with decompression sickness affecting workers. The bridge was completed in 1883 and opened on 24 May 1883. This construction story concerns underwater foundations, distinct from cable-spinning exhibits and from a general bridge-history story.",
-      "art_direction": "Create an explicitly interpretive cutaway of the Brooklyn-side caisson during sinking in 1870–1871: thick timber roof, iron-shod cutting edges, pressurized excavation chamber, access airlocks, supply shafts and water shafts for spoil removal, with masonry loading above. Use NPS nomination details and Municipal Archives drawings to verify dimensions, compartments, shafts and period lifting machinery before illustration. Show workers removing sediment below the cutting edge and keep the air/water boundary physically plausible; do not put both foundations on bedrock or show the finished bridge above an early caisson. Make chamber, cutting edge and increasing masonry load readable at wall distance and in grayscale; compose Frame orientations separately with quiet upper-right caption areas. Retain the human cost without suggesting that compressed-air work was safe.",
-      "rating": {
-        "recognition": 5,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 4,
-        "total": 24
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "National Park Service · Brooklyn Bridge National Historic Landmark nomination: pneumatic caisson construction and distinct foundation conditions",
-          "url": "https://npgallery.nps.gov/GetAsset/763eefb2-3e0e-44e3-be5e-c7bdd9608e7b/"
-        },
-        {
-          "name": "NYC Department of Transportation · Completed bridge and opening on 24 May 1883",
-          "url": "https://www.nyc.gov/html/dot/html/pr2024/new-phase-public-space-the-arches.shtml"
-        },
-        {
-          "name": "Historic American Engineering Record NY-18, Library of Congress · 1869–1883 construction, caisson depths and completed structure",
-          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1234/data/ny1234data.pdf"
-        }
-      ]
-    },
-    {
       "id": "thames-tunnel",
       "name": "Thames Tunnel",
       "location": "Rotherhithe–Wapping, London, United Kingdom",
@@ -105,6 +69,42 @@
         {
           "name": "London Museum · Completed tunnel and shield construction, 1825–1843",
           "url": "https://www.londonmuseum.org.uk/collections/v/object-95369/interior-of-the-thames-tunnel/"
+        }
+      ]
+    },
+    {
+      "id": "salginatobel-bridge",
+      "name": "Salginatobel Bridge",
+      "location": "Schiers, Graubünden, Switzerland",
+      "year": 1930,
+      "story": "Richard Coray’s timber falsework supported Maillart’s slender reinforced-concrete arch. Crews cast the thin arch slab symmetrically from both sides in one uninterrupted 40-hour operation. The structure was complete in early August 1930 before falsework lowering and load testing; the bridge association records traffic opening in mid-August. The construction angle is temporary support and pour sequence, distinct from Landwasser’s masonry lifting towers or a general surviving-bridge account.",
+      "art_direction": "Show the 1930 thin arch-slab pour on Richard Coray’s timber falsework spanning the Salgina gorge. Verify falsework geometry and the two advancing concrete fronts against association archive photographs and original drawings before illustration. Include hand mixing and wheelbarrows only where supported; distinguish the arch-slab stage from the later hollow-box sidewalls and deck. No completed bridge floating above the initial pour, steel arch, modern concrete pump or invented valley-floor trestle. Compose both Frame orientations separately, leaving quiet upper-right sky or rock; keep temporary timber versus permanent concrete legible in grayscale.",
+      "rating": {
+        "recognition": 3,
+        "visual_strength": 5,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 4,
+        "total": 22
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "Salginatobel Bridge association · Coray falsework, symmetric continuous arch pour and mid-August traffic opening",
+          "url": "https://www.salginatobelbridge.com/architectural-history"
+        },
+        {
+          "name": "Salginatobel Bridge association · Completed structure in early August before lowering and load test; 1929–1930 construction",
+          "url": "https://www.salginatobelbridge.com/technical-fact-sheet"
+        },
+        {
+          "name": "American Society of Civil Engineers · Completed 1930 bridge and staged construction of three-hinged hollow-box arch",
+          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/salginatobel-bridge"
         }
       ]
     }

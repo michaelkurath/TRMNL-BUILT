@@ -564,6 +564,39 @@
           "url": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1"
         }
       ]
+    },
+    {
+      "id": "brooklyn-bridge",
+      "name": "Brooklyn Bridge",
+      "location": "New York City, United States",
+      "year": 1883,
+      "caption": "Compressed air kept river water out while crews dug beneath the timber caissons.",
+      "detail": "Masonry above drove the caissons down. Compressed-air work caused decompression sickness. The completed bridge opened on 24 May 1883.",
+      "image_alt": "Artistic reconstruction of Brooklyn Bridge caisson excavation in 1870: workers shovel sediment below a massive timber roof with diagonal sidewall braces.",
+      "artwork": {
+        "landscape": "assets/exhibits/brooklyn-bridge-frame-landscape.jpg",
+        "portrait": "assets/exhibits/brooklyn-bridge-frame-portrait.jpg",
+        "wide": "assets/exhibits/brooklyn-bridge-wide.jpg",
+        "standard": "assets/exhibits/brooklyn-bridge-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "National Park Service · Brooklyn Bridge National Historic Landmark nomination: pneumatic caisson construction and distinct foundation conditions",
+          "url": "https://npgallery.nps.gov/GetAsset/763eefb2-3e0e-44e3-be5e-c7bdd9608e7b/"
+        },
+        {
+          "name": "NYC Department of Transportation · Completed bridge and opening on 24 May 1883",
+          "url": "https://www.nyc.gov/html/dot/html/pr2024/new-phase-public-space-the-arches.shtml"
+        },
+        {
+          "name": "Historic American Engineering Record NY-18, Library of Congress · 1869–1883 construction, caisson depths and completed structure",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1234/data/ny1234data.pdf"
+        },
+        {
+          "name": "Library of Congress · Frank Leslie’s 15 October 1870 interior views: timber bracing, excavation and spoil handling",
+          "url": "https://www.loc.gov/item/99472666/"
+        }
+      ]
     }
   ]
 }

@@ -73,18 +73,18 @@
       ]
     },
     {
-      "id": "salginatobel-bridge",
-      "name": "Salginatobel Bridge",
-      "location": "Schiers, Graubünden, Switzerland",
-      "year": 1930,
-      "story": "Richard Coray’s timber falsework supported Maillart’s slender reinforced-concrete arch. Crews cast the thin arch slab symmetrically from both sides in one uninterrupted 40-hour operation. The structure was complete in early August 1930 before falsework lowering and load testing; the bridge association records traffic opening in mid-August. The construction angle is temporary support and pour sequence, distinct from Landwasser’s masonry lifting towers or a general surviving-bridge account.",
-      "art_direction": "Show the 1930 thin arch-slab pour on Richard Coray’s timber falsework spanning the Salgina gorge. Verify falsework geometry and the two advancing concrete fronts against association archive photographs and original drawings before illustration. Include hand mixing and wheelbarrows only where supported; distinguish the arch-slab stage from the later hollow-box sidewalls and deck. No completed bridge floating above the initial pour, steel arch, modern concrete pump or invented valley-floor trestle. Compose both Frame orientations separately, leaving quiet upper-right sky or rock; keep temporary timber versus permanent concrete legible in grayscale.",
+      "id": "shrewsbury-flaxmill",
+      "name": "Shrewsbury Flaxmill Main Mill",
+      "location": "Ditherington, Shrewsbury, United Kingdom",
+      "year": 1797,
+      "story": "Charles Bage used cast-iron columns and beams with shallow brick floor arches, restrained by wrought-iron ties, to reduce the fire risk of timber-framed textile mills. The Main Mill opened and flax production began in 1797; the statutory record includes construction and development through 1800, followed by later alterations. The year denotes original opening, not the completion of every later building in the complex or the 2022 restoration. The construction angle is the iron-and-brick floor system, distinct from a general industrial-survival account.",
+      "art_direction": "Show one original Main Mill floor bay under construction circa 1796–1797, with cast-iron columns and transverse beams, shallow brick jack arches partly laid on timber centering, and wrought-iron restraint ties. Check original drawings and Historic England phase records for column section, beam profile, joints, arch direction and ties before illustration; distinguish original work from 1809–1812 alterations, the c1810 warehouse, 1897–1898 maltings conversion and modern strengthening. Avoid steel I-beams, welded joints, reinforced-concrete floors, giant skyscraper scale or modern machinery. Show bricklayers and hand tools only where supported. Keep iron, brick and temporary centering visually distinct in grayscale; independently compose Frame orientations with quiet upper-right caption areas. Describe improved fire resistance without claiming immunity to fire or structural failure.",
       "rating": {
         "recognition": 3,
-        "visual_strength": 5,
+        "visual_strength": 4,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 4,
+        "catalogue_fit": 5,
         "total": 22
       },
       "review": {
@@ -95,16 +95,16 @@
       },
       "sources": [
         {
-          "name": "Salginatobel Bridge association · Coray falsework, symmetric continuous arch pour and mid-August traffic opening",
-          "url": "https://www.salginatobelbridge.com/architectural-history"
+          "name": "Historic England · Main Mill opening in 1797, cast-iron frame, brick arches and wrought-iron ties",
+          "url": "https://historicengland.org.uk/campaigns/visit/shrewsbury-flax-mill/history/"
         },
         {
-          "name": "Salginatobel Bridge association · Completed structure in early August before lowering and load test; 1929–1930 construction",
-          "url": "https://www.salginatobelbridge.com/technical-fact-sheet"
+          "name": "Institution of Civil Engineers · Completed 1797 mill and iron-column, beam and brick-arch construction",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/shrewsbury-flaxmill-maltings"
         },
         {
-          "name": "American Society of Civil Engineers · Completed 1930 bridge and staged construction of three-hinged hollow-box arch",
-          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/salginatobel-bridge"
+          "name": "Historic England statutory list 1270576 · Spinning Mill phases, original construction through 1800 and later alterations",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1270576?section=official-list-entry"
         }
       ]
     }

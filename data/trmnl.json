@@ -597,6 +597,35 @@
           "url": "https://www.loc.gov/item/99472666/"
         }
       ]
+    },
+    {
+      "id": "salginatobel-bridge",
+      "name": "Salginatobel Bridge",
+      "location": "Schiers, Graubünden, Switzerland",
+      "year": 1930,
+      "caption": "Crews cast the thin concrete arch symmetrically from both sides on timber falsework.",
+      "detail": "The arch pour ran continuously for 40 hours. Completed in early August 1930; traffic followed in mid-August after the falsework was lowered.",
+      "image_alt": "Artistic reconstruction of Salginatobel Bridge in 1930: crews place the thin concrete arch on triangulated timber falsework above the gorge.",
+      "artwork": {
+        "landscape": "assets/exhibits/salginatobel-bridge-frame-landscape.jpg",
+        "portrait": "assets/exhibits/salginatobel-bridge-frame-portrait.jpg",
+        "wide": "assets/exhibits/salginatobel-bridge-wide.jpg",
+        "standard": "assets/exhibits/salginatobel-bridge-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Salginatobel Bridge association · Coray falsework, symmetric continuous arch pour and mid-August traffic opening",
+          "url": "https://www.salginatobelbridge.com/architectural-history"
+        },
+        {
+          "name": "Salginatobel Bridge association · Completed structure in early August before lowering and load test; 1929–1930 construction",
+          "url": "https://www.salginatobelbridge.com/technical-fact-sheet"
+        },
+        {
+          "name": "American Society of Civil Engineers · Completed 1930 bridge and staged construction of three-hinged hollow-box arch",
+          "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/salginatobel-bridge"
+        }
+      ]
     }
   ]
 }

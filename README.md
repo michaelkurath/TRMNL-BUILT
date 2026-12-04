@@ -33,6 +33,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Centre Pompidou | Supporting open floors with cast-steel rocker arms |
 | Habitat 67 | Factory-fitting concrete boxes before crane assembly |
 | Brooklyn Bridge | Compressed-air excavation beneath timber caissons |
+| Salginatobel Bridge | Symmetrical concrete arch pouring on timber falsework |
 
 ## Install BUILT
 

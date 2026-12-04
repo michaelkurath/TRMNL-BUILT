@@ -33,46 +33,6 @@
       ]
     },
     {
-      "id": "thames-tunnel",
-      "name": "Thames Tunnel",
-      "location": "Rotherhithe–Wapping, London, United Kingdom",
-      "year": 1843,
-      "story": "Brunel’s rectangular tunnelling shield supported the unstable face while miners removed individual poling boards to excavate small sections; propelling screws advanced the frames and brickwork followed behind. The completed tunnel opened to pedestrians on 25 March 1843, after earlier construction-site visits. It was later adapted for rail traffic, with the first steam train running through on 7 December 1869. This hand-excavated shield story differs from the live Gotthard tunnel-boring-machine exhibit and from a general survival or visitor-attraction account.",
-      "art_direction": "Create an explicitly interpretive cutaway showing one rectangular iron shield frame with three working levels at the face, individually supported poling boards, hand excavation, propelling screws and bricklayers lining the new length behind. Consult Brunel Museum watercolours, including the resident engineer’s frame drawings, and distinguish the early presentation design from the shield actually used at the chosen construction date. Verify temporary staging, tools, ground conditions and the twin brick arch geometry before artwork. No rotating cutterhead, circular Greathead shield, modern hydraulic TBM or railway during the original excavation scene. Make supported face versus freshly lined tunnel legible at wall distance and in grayscale; compose Frame orientations separately with quiet upper-right areas. Record the hazardous working conditions without implying that the shield eliminated flooding.",
-      "rating": {
-        "recognition": 3,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 23
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "Brunel Museum · Tunnel and shield watercolour: propelling screws, individual poling boards and following brickwork",
-          "url": "https://thebrunelmuseum.com/collection/section-of-the-tunnel-shield-and-movable-stage/"
-        },
-        {
-          "name": "Brunel Museum · Thames Tunnel archive: supported face, twelve shield frames and three working levels",
-          "url": "https://thebrunelmuseum.com/online/thames-tunnel-archive/"
-        },
-        {
-          "name": "Science Museum Group · Completed tunnel, pedestrian opening 25 March 1843 and first steam train 7 December 1869",
-          "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24782"
-        },
-        {
-          "name": "London Museum · Completed tunnel and shield construction, 1825–1843",
-          "url": "https://www.londonmuseum.org.uk/collections/v/object-95369/interior-of-the-thames-tunnel/"
-        }
-      ]
-    },
-    {
       "id": "shrewsbury-flaxmill",
       "name": "Shrewsbury Flaxmill Main Mill",
       "location": "Ditherington, Shrewsbury, United Kingdom",
@@ -105,6 +65,42 @@
         {
           "name": "Historic England statutory list 1270576 · Spinning Mill phases, original construction through 1800 and later alterations",
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1270576?section=official-list-entry"
+        }
+      ]
+    },
+    {
+      "id": "cape-hatteras-lighthouse-move",
+      "name": "Cape Hatteras Lighthouse Relocation",
+      "location": "Buxton, North Carolina, United States",
+      "year": 1999,
+      "story": "To escape shoreline erosion, crews moved the intact tower 2,900 feet inland on roller dollies. Vertical hydraulic jacks balanced the load while horizontal jacks pushed the steel cradle along tracks about five feet at a time. Travel began on 17 June and ended on 9 July 1999. The year marks the move, distinct from original construction and relighting.",
+      "art_direction": "Use the June 1999 site photographs to frame a low oblique view of the striped masonry base in transit. Show the yellow supporting beams, vertical jacks over rollers and horizontal push jacks aligned with the tracks behind the tower. Include a worker for scale. Preserve the track direction and beam layers in monochrome. Check stripe direction and the photographed stage before drawing. Avoid road vehicles carrying the tower or a crane lift. Compose both Frame views separately with quiet upper right.",
+      "rating": {
+        "recognition": 4,
+        "visual_strength": 5,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 5,
+        "total": 24
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "National Park Service · Travel dates, erosion, distance and jack strokes",
+          "url": "https://home.nps.gov/caha/learn/historyculture/themovefaqs.htm"
+        },
+        {
+          "name": "UNC ibiblio Lighthouse Directory · June 1999 field photographs of support beams, rollers and push jacks",
+          "url": "https://www.ibiblio.org/lighthouse/photos/AtlanticUS/HatterasMove/index.htm"
+        },
+        {
+          "name": "ANCHOR · Lift, roller dollies and steel track beams",
+          "url": "https://www.ncanchor.org/anchor/moving-cape-hatteras"
         }
       ]
     }

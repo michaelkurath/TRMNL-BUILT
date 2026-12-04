@@ -34,6 +34,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Habitat 67 | Factory-fitting concrete boxes before crane assembly |
 | Brooklyn Bridge | Compressed-air excavation beneath timber caissons |
 | Salginatobel Bridge | Symmetrical concrete arch pouring on timber falsework |
+| Thames Tunnel | Hand excavation behind Brunel’s shield, one board at a time |
 
 ## Install BUILT
 

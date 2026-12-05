@@ -626,6 +626,39 @@
           "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/salginatobel-bridge"
         }
       ]
+    },
+    {
+      "id": "thames-tunnel",
+      "name": "Thames Tunnel",
+      "location": "Rotherhithe–Wapping, London, United Kingdom",
+      "year": 1843,
+      "caption": "Miners removed one board at a time while Brunel’s shield held back the rest of the tunnel face.",
+      "detail": "Screws pushed the frames forward as bricklayers lined the tunnel behind them. It opened to pedestrians on 25 March 1843. The first train followed in 1869.",
+      "image_alt": "Artistic reconstruction of the Thames Tunnel in section. Miners dig on three levels of one shield frame while bricklayers extend the lining behind them.",
+      "artwork": {
+        "landscape": "assets/exhibits/thames-tunnel-frame-landscape.jpg",
+        "portrait": "assets/exhibits/thames-tunnel-frame-portrait.jpg",
+        "wide": "assets/exhibits/thames-tunnel-wide.jpg",
+        "standard": "assets/exhibits/thames-tunnel-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Brunel Museum · Tunnel and shield watercolour: propelling screws, individual poling boards and following brickwork",
+          "url": "https://thebrunelmuseum.com/collection/section-of-the-tunnel-shield-and-movable-stage/"
+        },
+        {
+          "name": "Brunel Museum · Thames Tunnel archive: supported face, twelve shield frames and three working levels",
+          "url": "https://thebrunelmuseum.com/online/thames-tunnel-archive/"
+        },
+        {
+          "name": "Science Museum Group · Completed tunnel, pedestrian opening 25 March 1843 and first steam train 7 December 1869",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24782"
+        },
+        {
+          "name": "London Museum · Completed tunnel and shield construction, 1825–1843",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-95369/interior-of-the-thames-tunnel/"
+        }
+      ]
     }
   ]
 }

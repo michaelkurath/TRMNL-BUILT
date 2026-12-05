@@ -659,6 +659,39 @@
           "url": "https://www.londonmuseum.org.uk/collections/v/object-95369/interior-of-the-thames-tunnel/"
         }
       ]
+    },
+    {
+      "id": "cape-hatteras-lighthouse-move",
+      "name": "Cape Hatteras Lighthouse Relocation",
+      "location": "Buxton, North Carolina, United States",
+      "year": 1999,
+      "sources": [
+        {
+          "name": "National Park Service · Roller dollies, track beams, landing and resumption of service",
+          "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+        },
+        {
+          "name": "National Park Service · Travel dates, erosion, distance and jack strokes",
+          "url": "https://home.nps.gov/caha/learn/historyculture/themovefaqs.htm"
+        },
+        {
+          "name": "UNC ibiblio Lighthouse Directory · June 1999 field photographs of support beams, rollers and push jacks",
+          "url": "https://www.ibiblio.org/lighthouse/photos/AtlanticUS/HatterasMove/index.htm"
+        },
+        {
+          "name": "ANCHOR · Lift, roller dollies and steel track beams",
+          "url": "https://www.ncanchor.org/anchor/moving-cape-hatteras"
+        }
+      ],
+      "caption": "Hydraulic jacks moved the intact lighthouse along steel tracks on roller dollies.",
+      "detail": "Crews moved the tower 2,900 feet. It reached its new foundation on 9 July 1999 and the light returned to service on 13 November.",
+      "image_alt": "Artistic reconstruction of the striped Cape Hatteras Lighthouse on a steel cradle carried by hydraulic jacks and roller dollies on tracks.",
+      "artwork": {
+        "landscape": "assets/exhibits/cape-hatteras-lighthouse-move-frame-landscape.jpg",
+        "portrait": "assets/exhibits/cape-hatteras-lighthouse-move-frame-portrait.jpg",
+        "wide": "assets/exhibits/cape-hatteras-lighthouse-move-wide.jpg",
+        "standard": "assets/exhibits/cape-hatteras-lighthouse-move-standard.jpg"
+      }
     }
   ]
 }

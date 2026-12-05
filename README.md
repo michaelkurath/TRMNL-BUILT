@@ -35,6 +35,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Brooklyn Bridge | Compressed-air excavation beneath timber caissons |
 | Salginatobel Bridge | Symmetrical concrete arch pouring on timber falsework |
 | Thames Tunnel | Hand excavation behind Brunel’s shield, one board at a time |
+| Cape Hatteras Lighthouse Relocation | Intact tower moved on hydraulic jacks and roller dollies |
 
 ## Install BUILT
 

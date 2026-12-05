@@ -69,12 +69,12 @@
       ]
     },
     {
-      "id": "cape-hatteras-lighthouse-move",
-      "name": "Cape Hatteras Lighthouse Relocation",
-      "location": "Buxton, North Carolina, United States",
-      "year": 1999,
-      "story": "To escape shoreline erosion, crews moved the intact tower 2,900 feet inland on roller dollies. Vertical hydraulic jacks balanced the load while horizontal jacks pushed the steel cradle along tracks about five feet at a time. Travel began on 17 June and ended on 9 July 1999. The year marks the move, distinct from original construction and relighting.",
-      "art_direction": "Use the June 1999 site photographs to frame a low oblique view of the striped masonry base in transit. Show the yellow supporting beams, vertical jacks over rollers and horizontal push jacks aligned with the tracks behind the tower. Include a worker for scale. Preserve the track direction and beam layers in monochrome. Check stripe direction and the photographed stage before drawing. Avoid road vehicles carrying the tower or a crane lift. Compose both Frame views separately with quiet upper right.",
+      "id": "expo-67-us-pavilion",
+      "name": "Expo 67 United States Pavilion",
+      "location": "Montréal, Québec, Canada",
+      "year": 1967,
+      "story": "The engineers sequenced erection so the double-layer geodesic steel dome supported itself as the frame grew, eliminating external scaffolding. Tubular members connected at welded cast-steel hubs. The pavilion was constructed from December 1965 to April 1967 for Expo 67. The year refers to the original pavilion, distinct from the later Biosphère museum.",
+      "art_direction": "Consult the city heritage survey and construction photographs to reconstruct a documented partial stage of the near-spherical dome. Show two distinct triangulated steel layers linked through their depth, with unfinished edges and one period-supported lifting operation. Confirm the erection front, support details and equipment before generating art. Use negative space to separate the open lattice from any installed acrylic panels and keep the upper right clear in each Frame orientation.",
       "rating": {
         "recognition": 4,
         "visual_strength": 5,
@@ -91,16 +91,16 @@
       },
       "sources": [
         {
-          "name": "National Park Service · Travel dates, erosion, distance and jack strokes",
-          "url": "https://home.nps.gov/caha/learn/historyculture/themovefaqs.htm"
+          "name": "Simpson Gumpertz & Heger · Completion, welded hubs and scaffold-free erection sequence",
+          "url": "https://www.sgh.com/project/u-s-pavilion-expo-67-worlds-fair-and-exposition/"
         },
         {
-          "name": "UNC ibiblio Lighthouse Directory · June 1999 field photographs of support beams, rollers and push jacks",
-          "url": "https://www.ibiblio.org/lighthouse/photos/AtlanticUS/HatterasMove/index.htm"
+          "name": "Ville de Montréal · Expo 67 heritage study, pavilion construction dates and welded steel tube lattice",
+          "url": "https://ville.montreal.qc.ca/pls/portal/docs/page/cons_pat_mtl_fr/media/documents/etude_patrimoniale_sur_les_temoins_materiels_de_lexpo_67.PDF#page=46"
         },
         {
-          "name": "ANCHOR · Lift, roller dollies and steel track beams",
-          "url": "https://www.ncanchor.org/anchor/moving-cape-hatteras"
+          "name": "AIA Journal · Contemporary clarification by the pavilion designers",
+          "url": "https://www.usmodernist.org/AJ/AJ-1967-04.pdf#page=108"
         }
       ]
     }

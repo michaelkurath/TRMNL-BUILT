@@ -36,6 +36,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Salginatobel Bridge | Symmetrical concrete arch pouring on timber falsework |
 | Thames Tunnel | Hand excavation behind Brunel’s shield, one board at a time |
 | Cape Hatteras Lighthouse Relocation | Intact tower moved on hydraulic jacks and roller dollies |
+| Shrewsbury Flaxmill Main Mill | Cast-iron framing with brick floor arches |
 
 ## Install BUILT
 

@@ -692,6 +692,35 @@
         "wide": "assets/exhibits/cape-hatteras-lighthouse-move-wide.jpg",
         "standard": "assets/exhibits/cape-hatteras-lighthouse-move-standard.jpg"
       }
+    },
+    {
+      "id": "shrewsbury-flaxmill",
+      "name": "Shrewsbury Flaxmill Main Mill",
+      "location": "Ditherington, Shrewsbury, United Kingdom",
+      "year": 1797,
+      "caption": "Cast-iron beams carried shallow brick arches, reducing the need for timber floors.",
+      "detail": "Wrought-iron ties restrained the arches. The Main Mill opened in 1797, and the listed construction phases extend to 1800.",
+      "image_alt": "Artistic reconstruction of bricklayers laying an arch over timber centering beside finished brick vaults carried by the mill’s cast-iron frame.",
+      "artwork": {
+        "landscape": "assets/exhibits/shrewsbury-flaxmill-frame-landscape.jpg",
+        "portrait": "assets/exhibits/shrewsbury-flaxmill-frame-portrait.jpg",
+        "wide": "assets/exhibits/shrewsbury-flaxmill-wide.jpg",
+        "standard": "assets/exhibits/shrewsbury-flaxmill-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Historic England · Main Mill opening in 1797, cast-iron frame, brick arches and wrought-iron ties",
+          "url": "https://historicengland.org.uk/campaigns/visit/shrewsbury-flax-mill/history/"
+        },
+        {
+          "name": "Institution of Civil Engineers · Completed 1797 mill and iron-column, beam and brick-arch construction",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/shrewsbury-flaxmill-maltings"
+        },
+        {
+          "name": "Historic England statutory list 1270576 · Spinning Mill phases, original construction through 1800 and later alterations",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1270576?section=official-list-entry"
+        }
+      ]
     }
   ]
 }

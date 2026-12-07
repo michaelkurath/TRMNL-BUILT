@@ -33,42 +33,6 @@
       ]
     },
     {
-      "id": "shrewsbury-flaxmill",
-      "name": "Shrewsbury Flaxmill Main Mill",
-      "location": "Ditherington, Shrewsbury, United Kingdom",
-      "year": 1797,
-      "story": "Charles Bage used cast-iron columns and beams with shallow brick floor arches, restrained by wrought-iron ties, to reduce the fire risk of timber-framed textile mills. The Main Mill opened and flax production began in 1797; the statutory record includes construction and development through 1800, followed by later alterations. The year denotes original opening, not the completion of every later building in the complex or the 2022 restoration. The construction angle is the iron-and-brick floor system, distinct from a general industrial-survival account.",
-      "art_direction": "Show one original Main Mill floor bay under construction circa 1796–1797, with cast-iron columns and transverse beams, shallow brick jack arches partly laid on timber centering, and wrought-iron restraint ties. Check original drawings and Historic England phase records for column section, beam profile, joints, arch direction and ties before illustration; distinguish original work from 1809–1812 alterations, the c1810 warehouse, 1897–1898 maltings conversion and modern strengthening. Avoid steel I-beams, welded joints, reinforced-concrete floors, giant skyscraper scale or modern machinery. Show bricklayers and hand tools only where supported. Keep iron, brick and temporary centering visually distinct in grayscale; independently compose Frame orientations with quiet upper-right caption areas. Describe improved fire resistance without claiming immunity to fire or structural failure.",
-      "rating": {
-        "recognition": 3,
-        "visual_strength": 4,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 22
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "Historic England · Main Mill opening in 1797, cast-iron frame, brick arches and wrought-iron ties",
-          "url": "https://historicengland.org.uk/campaigns/visit/shrewsbury-flax-mill/history/"
-        },
-        {
-          "name": "Institution of Civil Engineers · Completed 1797 mill and iron-column, beam and brick-arch construction",
-          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/shrewsbury-flaxmill-maltings"
-        },
-        {
-          "name": "Historic England statutory list 1270576 · Spinning Mill phases, original construction through 1800 and later alterations",
-          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1270576?section=official-list-entry"
-        }
-      ]
-    },
-    {
       "id": "expo-67-us-pavilion",
       "name": "Expo 67 United States Pavilion",
       "location": "Montréal, Québec, Canada",
@@ -101,6 +65,46 @@
         {
           "name": "AIA Journal · Contemporary clarification by the pavilion designers",
           "url": "https://www.usmodernist.org/AJ/AJ-1967-04.pdf#page=108"
+        }
+      ]
+    },
+    {
+      "id": "gatun-locks",
+      "name": "Gatún Locks",
+      "location": "Colón Province, Panama",
+      "year": 1913,
+      "story": "At the original Gatún Locks, crews placed the massive walls in 36-foot sections using full-section steel forms. Moving cableway towers carried concrete buckets across the lock site. The locks were completed in 1913, before the first complete canal passage by a self-propelled oceangoing vessel in January 1914 and the official canal opening on 15 August 1914.",
+      "art_direction": "Use period photographs and engineering accounts to show a cableway bucket suspended across the dry lock excavation above full-section steel wall forms. Show parallel rail tracks and tall travelling towers on opposite banks, a completed adjacent concrete section and workers for scale. Verify the tower spacing, form geometry and the photographed construction phase. Keep the bucket and forms legible in monochrome and compose both Frame orientations with quiet upper-right space.",
+      "rating": {
+        "recognition": 5,
+        "visual_strength": 5,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 4,
+        "total": 24
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "Panama Canal Authority · Gatún Locks completed in 1913",
+          "url": "https://pancanal.com/wp-content/uploads/2022/08/EvalSismica.pdf#page=15"
+        },
+        {
+          "name": "Panama Canal Authority · First full vessel passage and official opening",
+          "url": "https://pancanal.com/en/end-of-the-construction/"
+        },
+        {
+          "name": "ASCE Engineering the Panama Canal · Duplex cableways and full-section steel forms",
+          "url": "https://web.mst.edu/lib-circ/files/special%20collections/drogers.pdf#page=65"
+        },
+        {
+          "name": "Biblioteca Nacional de Panamá · Contemporary account of cableway buckets and 36-foot steel-formed sections",
+          "url": "https://bdigital.binal.ac.pa/bdp/the%20americans%20in%20Panama3.pdf#page=67"
         }
       ]
     }

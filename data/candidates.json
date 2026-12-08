@@ -69,18 +69,18 @@
       ]
     },
     {
-      "id": "gatun-locks",
-      "name": "Gatún Locks",
-      "location": "Colón Province, Panama",
-      "year": 1913,
-      "story": "At the original Gatún Locks, crews placed the massive walls in 36-foot sections using full-section steel forms. Moving cableway towers carried concrete buckets across the lock site. The locks were completed in 1913, before the first complete canal passage by a self-propelled oceangoing vessel in January 1914 and the official canal opening on 15 August 1914.",
-      "art_direction": "Use period photographs and engineering accounts to show a cableway bucket suspended across the dry lock excavation above full-section steel wall forms. Show parallel rail tracks and tall travelling towers on opposite banks, a completed adjacent concrete section and workers for scale. Verify the tower spacing, form geometry and the photographed construction phase. Keep the bucket and forms legible in monochrome and compose both Frame orientations with quiet upper-right space.",
+      "id": "battersea-power-station",
+      "name": "Battersea Power Station",
+      "location": "London, United Kingdom",
+      "year": 1955,
+      "story": "Crews erected the steel frame and clad it in brown Blockley bricks, laid mainly in English bond. Station A began generating in 1933 and was completed in 1935. The fourth chimney completed the combined station in 1955, decades before the redevelopment.",
+      "art_direction": "Use a documented Station A construction view to show the edge of the rising brick envelope against exposed steel bays. Match brick bond, frame geometry and any lifting equipment to the archival phase. Keep the later eastern half and replacement chimneys out of the scene. Compose both Frame orientations separately and preserve the steel-to-brick transition in grayscale.",
       "rating": {
         "recognition": 5,
         "visual_strength": 5,
-        "story_strength": 5,
+        "story_strength": 4,
         "evidence_clarity": 5,
-        "catalogue_fit": 4,
+        "catalogue_fit": 5,
         "total": 24
       },
       "review": {
@@ -91,20 +91,20 @@
       },
       "sources": [
         {
-          "name": "Panama Canal Authority · Gatún Locks completed in 1913",
-          "url": "https://pancanal.com/wp-content/uploads/2022/08/EvalSismica.pdf#page=15"
+          "name": "Historic England · Listed fabric and construction phases",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357620?section=overview"
         },
         {
-          "name": "Panama Canal Authority · First full vessel passage and official opening",
-          "url": "https://pancanal.com/en/end-of-the-construction/"
+          "name": "Wandsworth planning heritage assessment · Original steel frame, brick envelope and phase imagery",
+          "url": "https://www.wandsworth.gov.uk/media/i5ice0ku/cda33_booker_heritage_townscape_and_visual_impact_assessment.pdf#page=33"
         },
         {
-          "name": "ASCE Engineering the Panama Canal · Duplex cableways and full-section steel forms",
-          "url": "https://web.mst.edu/lib-circ/files/special%20collections/drogers.pdf#page=65"
+          "name": "Battersea Power Station · Owner timeline",
+          "url": "https://batterseapowerstation.co.uk/about/heritage-history/"
         },
         {
-          "name": "Biblioteca Nacional de Panamá · Contemporary account of cableway buckets and 36-foot steel-formed sections",
-          "url": "https://bdigital.binal.ac.pa/bdp/the%20americans%20in%20Panama3.pdf#page=67"
+          "name": "British Heritage · Frame and cladding sequence and first generation",
+          "url": "https://britishheritage.org/battersea-power-station"
         }
       ]
     }

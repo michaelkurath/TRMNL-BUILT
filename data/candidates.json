@@ -69,18 +69,18 @@
       ]
     },
     {
-      "id": "battersea-power-station",
-      "name": "Battersea Power Station",
-      "location": "London, United Kingdom",
-      "year": 1955,
-      "story": "Crews erected the steel frame and clad it in brown Blockley bricks, laid mainly in English bond. Station A began generating in 1933 and was completed in 1935. The fourth chimney completed the combined station in 1955, decades before the redevelopment.",
-      "art_direction": "Use a documented Station A construction view to show the edge of the rising brick envelope against exposed steel bays. Match brick bond, frame geometry and any lifting equipment to the archival phase. Keep the later eastern half and replacement chimneys out of the scene. Compose both Frame orientations separately and preserve the steel-to-brick transition in grayscale.",
+      "id": "marina-bay-sands-skypark",
+      "name": "Marina Bay Sands SkyPark",
+      "location": "Singapore",
+      "year": 2010,
+      "story": "Crews assembled prefabricated steelwork into large sections at ground level and lifted them to the hotel roofs with strand jacks mounted in temporary gantries. The steel package was substantially complete in March 2010. A partial resort opening in April preceded the June opening of the SkyPark.",
+      "art_direction": "Use the CTBUH erection diagrams and contractor photographs to depict one documented lift. Show an unfinished steel section suspended by vertical strands below the temporary roof gantry, with the correct adjacent tower geometry. Separate strands, steelwork and tower silhouettes in grayscale. Keep upper-right sky quiet in both compositions. Exclude the finished deck and pool from the segment being lifted.",
       "rating": {
         "recognition": 5,
         "visual_strength": 5,
-        "story_strength": 4,
+        "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 5,
+        "catalogue_fit": 4,
         "total": 24
       },
       "review": {
@@ -91,20 +91,16 @@
       },
       "sources": [
         {
-          "name": "Historic England · Listed fabric and construction phases",
-          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357620?section=overview"
+          "name": "JFE Engineering · Steelwork contract, strand jacks and completion milestones",
+          "url": "https://www.jfe-eng.co.jp/en/products/project/architecture01.html"
         },
         {
-          "name": "Wandsworth planning heritage assessment · Original steel frame, brick envelope and phase imagery",
-          "url": "https://www.wandsworth.gov.uk/media/i5ice0ku/cda33_booker_heritage_townscape_and_visual_impact_assessment.pdf#page=33"
+          "name": "CTBUH Journal · Prefabricated sections and documented erection phases",
+          "url": "https://architecture-history.org/library/AJ/Marina%20Bay%20Sands%2C%20Singapore.pdf#page=6"
         },
         {
-          "name": "Battersea Power Station · Owner timeline",
-          "url": "https://batterseapowerstation.co.uk/about/heritage-history/"
-        },
-        {
-          "name": "British Heritage · Frame and cladding sequence and first generation",
-          "url": "https://britishheritage.org/battersea-power-station"
+          "name": "Arup Journal · Resort opening chronology",
+          "url": "https://www.arup.com/globalassets/downloads/arup-journal/the-arup-journal-2012-issue-1.pdf#page=7"
         }
       ]
     }

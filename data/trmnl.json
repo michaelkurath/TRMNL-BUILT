@@ -758,6 +758,47 @@
           "url": "https://pancanal.com/canal-de-panama-celebra-100-anos-de-primer-esclusaje/"
         }
       ]
+    },
+    {
+      "id": "battersea-power-station",
+      "name": "Battersea Power Station",
+      "location": "London, United Kingdom",
+      "year": 1955,
+      "caption": "Crews clad Battersea A’s steel frame in brown brick as each section of steelwork was finished.",
+      "detail": "Brickwork rose from 1931 to 1933. Station A began generating in 1933 and was completed in 1935. The fourth chimney completed the complex in 1955.",
+      "image_alt": "Artistic reconstruction of bricklayers on scaffolds building Battersea A’s fluted brick facade beside exposed riveted steel bays.",
+      "artwork": {
+        "landscape": "assets/exhibits/battersea-power-station-frame-landscape.jpg",
+        "portrait": "assets/exhibits/battersea-power-station-frame-portrait.jpg",
+        "wide": "assets/exhibits/battersea-power-station-wide.jpg",
+        "standard": "assets/exhibits/battersea-power-station-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Historic England · Listed fabric and construction phases",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357620?section=overview"
+        },
+        {
+          "name": "Wandsworth planning heritage assessment · Original steel frame, brick envelope and phase imagery",
+          "url": "https://www.wandsworth.gov.uk/media/i5ice0ku/cda33_booker_heritage_townscape_and_visual_impact_assessment.pdf#page=33"
+        },
+        {
+          "name": "Battersea Power Station · Owner timeline",
+          "url": "https://batterseapowerstation.co.uk/about/heritage-history/"
+        },
+        {
+          "name": "British Heritage · Frame and cladding sequence and first generation",
+          "url": "https://britishheritage.org/battersea-power-station"
+        },
+        {
+          "name": "Survey of London · Original steel and brick construction sequence and first generation",
+          "url": "https://www.ucl.ac.uk/bartlett/sites/bartlett/files/49.9._battersea_power_station.pdf#page=13"
+        },
+        {
+          "name": "Wandsworth heritage assessment · Station A construction photographs",
+          "url": "https://www.wandsworth.gov.uk/media/i5ice0ku/cda33_booker_heritage_townscape_and_visual_impact_assessment.pdf#page=34"
+        }
+      ]
     }
   ]
 }

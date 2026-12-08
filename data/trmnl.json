@@ -721,6 +721,43 @@
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1270576?section=official-list-entry"
         }
       ]
+    },
+    {
+      "id": "gatun-locks",
+      "name": "Gatún Locks",
+      "location": "Colón Province, Panama",
+      "year": 1913,
+      "caption": "Cableways lowered buckets of concrete into steel forms for the lock walls.",
+      "detail": "Crews cast 36-foot wall sections. Gatún was completed in May 1913 and first trialled that September. The canal officially opened in August 1914.",
+      "image_alt": "Artistic reconstruction of a cableway bucket above steel wall forms and a dry chamber at the original Gatún Locks construction site.",
+      "artwork": {
+        "landscape": "assets/exhibits/gatun-locks-frame-landscape.jpg",
+        "portrait": "assets/exhibits/gatun-locks-frame-portrait.jpg",
+        "wide": "assets/exhibits/gatun-locks-wide.jpg",
+        "standard": "assets/exhibits/gatun-locks-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "Panama Canal Authority · Gatún Locks completed in 1913",
+          "url": "https://pancanal.com/wp-content/uploads/2022/08/EvalSismica.pdf#page=15"
+        },
+        {
+          "name": "Panama Canal Authority · First full vessel passage and official opening",
+          "url": "https://pancanal.com/en/end-of-the-construction/"
+        },
+        {
+          "name": "ASCE Engineering the Panama Canal · Duplex cableways and full-section steel forms",
+          "url": "https://web.mst.edu/lib-circ/files/special%20collections/drogers.pdf#page=65"
+        },
+        {
+          "name": "Biblioteca Nacional de Panamá · Contemporary account of cableway buckets and 36-foot steel-formed sections",
+          "url": "https://bdigital.binal.ac.pa/bdp/the%20americans%20in%20Panama3.pdf#page=67"
+        },
+        {
+          "name": "Panama Canal Authority · May 1913 completion and September trial lockage",
+          "url": "https://pancanal.com/canal-de-panama-celebra-100-anos-de-primer-esclusaje/"
+        }
+      ]
     }
   ]
 }

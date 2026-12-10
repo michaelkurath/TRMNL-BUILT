@@ -39,6 +39,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Shrewsbury Flaxmill Main Mill | Cast-iron framing with brick floor arches |
 | Gatún Locks | Cableway concrete delivery and steel wall forms |
 | Battersea Power Station | Brown brick cladding added in stages to Station A’s steel frame |
+| Marina Bay Sands SkyPark | Steel bridge sections lifted by roof-mounted strand jacks |
 
 ## Install BUILT
 

@@ -69,19 +69,19 @@
       ]
     },
     {
-      "id": "marina-bay-sands-skypark",
-      "name": "Marina Bay Sands SkyPark",
-      "location": "Singapore",
-      "year": 2010,
-      "story": "Crews assembled prefabricated steelwork into large sections at ground level and lifted them to the hotel roofs with strand jacks mounted in temporary gantries. The steel package was substantially complete in March 2010. A partial resort opening in April preceded the June opening of the SkyPark.",
-      "art_direction": "Use the CTBUH erection diagrams and contractor photographs to depict one documented lift. Show an unfinished steel section suspended by vertical strands below the temporary roof gantry, with the correct adjacent tower geometry. Separate strands, steelwork and tower silhouettes in grayscale. Keep upper-right sky quiet in both compositions. Exclude the finished deck and pool from the segment being lifted.",
+      "id": "glenfinnan-viaduct",
+      "name": "Glenfinnan Viaduct",
+      "location": "Glenfinnan, Highland, Scotland",
+      "year": 1901,
+      "story": "Robert McAlpine & Sons built the 21-span railway viaduct on a curve in unreinforced mass concrete. The material avoided having to dress the hard local schist for masonry. The crossing was usable for construction materials by October 1898. The Fort William to Mallaig line opened on 1 April 1901.",
+      "art_direction": "Use historic photographs and engineering records to establish the formwork and centering before illustrating one arch under construction. Show semicircular arch rings along the curving alignment, adjacent stripped concrete and period timber supports where documented. Verify delivery equipment before depicting it. Preserve the concrete-to-formwork transition in both grayscale crops and keep quiet upper-right space in separately composed Frame views.",
       "rating": {
         "recognition": 5,
         "visual_strength": 5,
-        "story_strength": 5,
+        "story_strength": 4,
         "evidence_clarity": 5,
         "catalogue_fit": 4,
-        "total": 24
+        "total": 23
       },
       "review": {
         "fact_check": true,
@@ -91,16 +91,16 @@
       },
       "sources": [
         {
-          "name": "JFE Engineering · Steelwork contract, strand jacks and completion milestones",
-          "url": "https://www.jfe-eng.co.jp/en/products/project/architecture01.html"
+          "name": "National Transport Trust · Mass concrete, schist, construction use and railway opening",
+          "url": "https://www.nationaltransporttrust.org.uk/heritage-sites/heritage-detail/glenfinnan-viaduct"
         },
         {
-          "name": "CTBUH Journal · Prefabricated sections and documented erection phases",
-          "url": "https://architecture-history.org/library/AJ/Marina%20Bay%20Sands%2C%20Singapore.pdf#page=6"
+          "name": "Sir Robert McAlpine · Contractor history, concrete and 21 arches",
+          "url": "https://www.srm.com/projects/glenfinnan-viaduct/"
         },
         {
-          "name": "Arup Journal · Resort opening chronology",
-          "url": "https://www.arup.com/globalassets/downloads/arup-journal/the-arup-journal-2012-issue-1.pdf#page=7"
+          "name": "Network Rail · Mass concrete construction and use by 1898",
+          "url": "https://www.networkrail.co.uk/stories/film-the-magic-of-the-glenfinnan-viaduct/"
         }
       ]
     }

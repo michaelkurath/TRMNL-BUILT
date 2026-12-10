@@ -799,6 +799,35 @@
           "url": "https://www.wandsworth.gov.uk/media/i5ice0ku/cda33_booker_heritage_townscape_and_visual_impact_assessment.pdf#page=34"
         }
       ]
+    },
+    {
+      "id": "marina-bay-sands-skypark",
+      "name": "Marina Bay Sands SkyPark",
+      "location": "Singapore",
+      "year": 2010,
+      "sources": [
+        {
+          "name": "JFE Engineering · Steelwork contract, strand jacks and completion milestones",
+          "url": "https://www.jfe-eng.co.jp/en/products/project/architecture01.html"
+        },
+        {
+          "name": "CTBUH Journal · Prefabricated sections and documented erection phases",
+          "url": "https://architecture-history.org/library/AJ/Marina%20Bay%20Sands%2C%20Singapore.pdf#page=6"
+        },
+        {
+          "name": "Arup Journal · Resort opening chronology",
+          "url": "https://www.arup.com/globalassets/downloads/arup-journal/the-arup-journal-2012-issue-1.pdf#page=7"
+        }
+      ],
+      "caption": "Roof-mounted strand jacks lifted steel bridge sections between the hotel towers.",
+      "detail": "Crews assembled the sections at ground level. Steelwork was substantially complete in March 2010, and the SkyPark opened in June.",
+      "image_alt": "Artistic reconstruction of a SkyPark steel section suspended between two towers on vertical strands from temporary roof gantries.",
+      "artwork": {
+        "landscape": "assets/exhibits/marina-bay-sands-skypark-frame-landscape.jpg",
+        "portrait": "assets/exhibits/marina-bay-sands-skypark-frame-portrait.jpg",
+        "wide": "assets/exhibits/marina-bay-sands-skypark-wide.jpg",
+        "standard": "assets/exhibits/marina-bay-sands-skypark-standard.jpg"
+      }
     }
   ]
 }

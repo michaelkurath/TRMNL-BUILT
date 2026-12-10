@@ -69,19 +69,19 @@
       ]
     },
     {
-      "id": "glenfinnan-viaduct",
-      "name": "Glenfinnan Viaduct",
-      "location": "Glenfinnan, Highland, Scotland",
-      "year": 1901,
-      "story": "Robert McAlpine & Sons built the 21-span railway viaduct on a curve in unreinforced mass concrete. The material avoided having to dress the hard local schist for masonry. The crossing was usable for construction materials by October 1898. The Fort William to Mallaig line opened on 1 April 1901.",
-      "art_direction": "Use historic photographs and engineering records to establish the formwork and centering before illustrating one arch under construction. Show semicircular arch rings along the curving alignment, adjacent stripped concrete and period timber supports where documented. Verify delivery equipment before depicting it. Preserve the concrete-to-formwork transition in both grayscale crops and keep quiet upper-right space in separately composed Frame views.",
+      "id": "arecibo-telescope",
+      "name": "Arecibo Telescope",
+      "location": "Arecibo, Puerto Rico",
+      "year": 1963,
+      "story": "Crews assembled the triangular feed platform on the floor of a natural bowl. Temporary lifting cables raised it before permanent cable groups connected its corners to three concrete towers. The original telescope was essentially complete by August 1963 and formally opened on 1 November. This entry concerns the original build. The platform collapsed in 2020 after decades of use and subsequent alterations.",
+      "art_direction": "Reconstruct the original platform lift using the National Register construction photographs and engineering report Appendix C. Show the triangular truss suspended above an unfinished bowl, with the three concrete towers on surrounding hills and the temporary lifting cables arranged as documented. Check the rigging and phase against the archival photographs. Exclude the later Gregorian dome and finished reflector. Keep the platform silhouette clear in monochrome and maintain quiet upper-right space in both Frame views.",
       "rating": {
         "recognition": 5,
         "visual_strength": 5,
-        "story_strength": 4,
+        "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 4,
-        "total": 23
+        "total": 24
       },
       "review": {
         "fact_check": true,
@@ -91,16 +91,20 @@
       },
       "sources": [
         {
-          "name": "National Transport Trust · Mass concrete, schist, construction use and railway opening",
-          "url": "https://www.nationaltransporttrust.org.uk/heritage-sites/heritage-detail/glenfinnan-viaduct"
+          "name": "National Register nomination · Platform assembly, lift and permanent suspension",
+          "url": "https://docs.pr.gov/files/OECH/Lugares%20Historicos/Propiedades%20en%20el%20Registro%20Nacional/Arecibo/Observatorio%20de%20Arecibo.pdf#page=36"
         },
         {
-          "name": "Sir Robert McAlpine · Contractor history, concrete and 21 arches",
-          "url": "https://www.srm.com/projects/glenfinnan-viaduct/"
+          "name": "Thornton Tomasetti · Original construction photographs and lifting system",
+          "url": "https://www.thorntontomasetti.com/sites/default/files/2022-08/TT-Arecibo-Forensic-Investigation-Report.pdf#page=87"
         },
         {
-          "name": "Network Rail · Mass concrete construction and use by 1898",
-          "url": "https://www.networkrail.co.uk/stories/film-the-magic-of-the-glenfinnan-viaduct/"
+          "name": "National Academies · Completion, original geometry and later collapse",
+          "url": "https://www.nationalacademies.org/read/26982/chapter/3"
+        },
+        {
+          "name": "NSF environmental impact statement · Formal opening",
+          "url": "https://nsf-gov-resources.nsf.gov/files/Arecibo-FEIS-Appendix-1.pdf#page=179"
         }
       ]
     }

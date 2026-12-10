@@ -828,6 +828,39 @@
         "wide": "assets/exhibits/marina-bay-sands-skypark-wide.jpg",
         "standard": "assets/exhibits/marina-bay-sands-skypark-standard.jpg"
       }
+    },
+    {
+      "id": "glenfinnan-viaduct",
+      "name": "Glenfinnan Viaduct",
+      "location": "Glenfinnan, Highland, Scotland",
+      "year": 1901,
+      "caption": "Crews cast Glenfinnan’s mass-concrete arches on temporary timber centering.",
+      "detail": "The 21-span viaduct carried construction materials by October 1898. The Fort William to Mallaig railway opened on 1 April 1901.",
+      "image_alt": "Artistic reconstruction of timber centering beneath unfinished concrete arches on the curved Glenfinnan Viaduct.",
+      "artwork": {
+        "landscape": "assets/exhibits/glenfinnan-viaduct-frame-landscape.jpg",
+        "portrait": "assets/exhibits/glenfinnan-viaduct-frame-portrait.jpg",
+        "wide": "assets/exhibits/glenfinnan-viaduct-wide.jpg",
+        "standard": "assets/exhibits/glenfinnan-viaduct-standard.jpg"
+      },
+      "sources": [
+        {
+          "name": "National Transport Trust · Mass concrete, schist, construction use and railway opening",
+          "url": "https://www.nationaltransporttrust.org.uk/heritage-sites/heritage-detail/glenfinnan-viaduct"
+        },
+        {
+          "name": "Sir Robert McAlpine · Contractor history, concrete and 21 arches",
+          "url": "https://www.srm.com/projects/glenfinnan-viaduct/"
+        },
+        {
+          "name": "Network Rail · Mass concrete construction and use by 1898",
+          "url": "https://www.networkrail.co.uk/stories/film-the-magic-of-the-glenfinnan-viaduct/"
+        },
+        {
+          "name": "RCAHMS and National Railway Museum · Construction photographs and timber centering",
+          "url": "https://i.rcahms.gov.uk/canmore-pdf/WP00003849.pdf#page=1"
+        }
+      ]
     }
   ]
 }

@@ -33,42 +33,6 @@
       ]
     },
     {
-      "id": "expo-67-us-pavilion",
-      "name": "Expo 67 United States Pavilion",
-      "location": "Montréal, Québec, Canada",
-      "year": 1967,
-      "story": "The engineers sequenced erection so the double-layer geodesic steel dome supported itself as the frame grew, eliminating external scaffolding. Tubular members connected at welded cast-steel hubs. The pavilion was constructed from December 1965 to April 1967 for Expo 67. The year refers to the original pavilion, distinct from the later Biosphère museum.",
-      "art_direction": "Consult the city heritage survey and construction photographs to reconstruct a documented partial stage of the near-spherical dome. Show two distinct triangulated steel layers linked through their depth, with unfinished edges and one period-supported lifting operation. Confirm the erection front, support details and equipment before generating art. Use negative space to separate the open lattice from any installed acrylic panels and keep the upper right clear in each Frame orientation.",
-      "rating": {
-        "recognition": 4,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 24
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "Simpson Gumpertz & Heger · Completion, welded hubs and scaffold-free erection sequence",
-          "url": "https://www.sgh.com/project/u-s-pavilion-expo-67-worlds-fair-and-exposition/"
-        },
-        {
-          "name": "Ville de Montréal · Expo 67 heritage study, pavilion construction dates and welded steel tube lattice",
-          "url": "https://ville.montreal.qc.ca/pls/portal/docs/page/cons_pat_mtl_fr/media/documents/etude_patrimoniale_sur_les_temoins_materiels_de_lexpo_67.PDF#page=46"
-        },
-        {
-          "name": "AIA Journal · Contemporary clarification by the pavilion designers",
-          "url": "https://www.usmodernist.org/AJ/AJ-1967-04.pdf#page=108"
-        }
-      ]
-    },
-    {
       "id": "arecibo-telescope",
       "name": "Arecibo Telescope",
       "location": "Arecibo, Puerto Rico",
@@ -105,6 +69,42 @@
         {
           "name": "NSF environmental impact statement · Formal opening",
           "url": "https://nsf-gov-resources.nsf.gov/files/Arecibo-FEIS-Appendix-1.pdf#page=179"
+        }
+      ]
+    },
+    {
+      "id": "salk-institute-laboratories",
+      "name": "Salk Institute Laboratories",
+      "location": "La Jolla, California, United States",
+      "year": 1967,
+      "story": "Deep concrete Vierendeel trusses span the laboratories without interior columns. Their rectangular openings carry ducts and pipes within accessible service floors. The institute opened in temporary quarters in 1963, researchers moved into the new north laboratories in 1966, and the owner’s timeline records construction completion in 1967.",
+      "art_direction": "Use the historic resource report, original sections and construction photographs to depict one laboratory bay during fit-out. Show a deep concrete truss with rectangular openings carrying partially installed ductwork above a clear laboratory floor. Verify the construction stage and temporary equipment against period evidence. Keep the truss and ductwork distinguishable in grayscale and allow quiet upper-right caption space in both Frame views.",
+      "rating": {
+        "recognition": 4,
+        "visual_strength": 4,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 5,
+        "total": 23
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "Salk Institute · Temporary opening, first north lab occupancy and construction completion",
+          "url": "https://www.salk.edu/about/history-of-salk/"
+        },
+        {
+          "name": "City of San Diego historic resources report · Concrete Vierendeel trusses and column-free labs",
+          "url": "https://docs.sandiego.gov/councildockets_attach/2008/October/10-21-2008_Item_330_Part_2_of_8.pdf#page=165"
+        },
+        {
+          "name": "Journal of Architecture · Komendant’s truss and service distribution design",
+          "url": "https://architecture-farm.com/wp-content/uploads/2026/03/leslie-things-in-their-best-order-2003.pdf#page=7"
         }
       ]
     }

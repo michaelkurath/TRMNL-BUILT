@@ -41,6 +41,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Battersea Power Station | Brown brick cladding added in stages to Station A’s steel frame |
 | Marina Bay Sands SkyPark | Steel bridge sections lifted by roof-mounted strand jacks |
 | Glenfinnan Viaduct | Unreinforced mass-concrete arches cast on timber centering |
+| Expo 67 United States Pavilion | Self-supporting double-layer steel dome erected without external scaffolding |
 
 ## Install BUILT
 

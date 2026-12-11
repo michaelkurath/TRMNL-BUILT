@@ -861,6 +861,35 @@
           "url": "https://i.rcahms.gov.uk/canmore-pdf/WP00003849.pdf#page=1"
         }
       ]
+    },
+    {
+      "id": "expo-67-us-pavilion",
+      "name": "Expo 67 United States Pavilion",
+      "location": "Montréal, Québec, Canada",
+      "year": 1967,
+      "sources": [
+        {
+          "name": "Simpson Gumpertz & Heger · Completion, welded hubs and scaffold-free erection sequence",
+          "url": "https://www.sgh.com/project/u-s-pavilion-expo-67-worlds-fair-and-exposition/"
+        },
+        {
+          "name": "Ville de Montréal · Expo 67 heritage study, pavilion construction dates and welded steel tube lattice",
+          "url": "https://ville.montreal.qc.ca/pls/portal/docs/page/cons_pat_mtl_fr/media/documents/etude_patrimoniale_sur_les_temoins_materiels_de_lexpo_67.PDF#page=46"
+        },
+        {
+          "name": "AIA Journal · Contemporary clarification by the pavilion designers",
+          "url": "https://www.usmodernist.org/AJ/AJ-1967-04.pdf#page=108"
+        }
+      ],
+      "caption": "The double-layer steel dome supported itself as it grew, without external scaffolding.",
+      "detail": "Steel tubes met at welded cast-steel hubs. The pavilion was completed in April 1967 for Montréal’s world exhibition.",
+      "image_alt": "Artistic reconstruction of the unfinished Expo 67 U.S. Pavilion, showing two layers of steel lattice at the open edge of the dome.",
+      "artwork": {
+        "landscape": "assets/exhibits/expo-67-us-pavilion-frame-landscape.jpg",
+        "portrait": "assets/exhibits/expo-67-us-pavilion-frame-portrait.jpg",
+        "wide": "assets/exhibits/expo-67-us-pavilion-wide.jpg",
+        "standard": "assets/exhibits/expo-67-us-pavilion-standard.jpg"
+      }
     }
   ]
 }

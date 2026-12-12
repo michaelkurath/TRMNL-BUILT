@@ -42,6 +42,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Marina Bay Sands SkyPark | Steel bridge sections lifted by roof-mounted strand jacks |
 | Glenfinnan Viaduct | Unreinforced mass-concrete arches cast on timber centering |
 | Expo 67 United States Pavilion | Self-supporting double-layer steel dome erected without external scaffolding |
+| Arecibo Telescope | Ground-assembled triangular feed platform raised on temporary cables |
 
 ## Install BUILT
 

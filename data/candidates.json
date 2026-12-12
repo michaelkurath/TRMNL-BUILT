@@ -33,46 +33,6 @@
       ]
     },
     {
-      "id": "arecibo-telescope",
-      "name": "Arecibo Telescope",
-      "location": "Arecibo, Puerto Rico",
-      "year": 1963,
-      "story": "Crews assembled the triangular feed platform on the floor of a natural bowl. Temporary lifting cables raised it before permanent cable groups connected its corners to three concrete towers. The original telescope was essentially complete by August 1963 and formally opened on 1 November. This entry concerns the original build. The platform collapsed in 2020 after decades of use and subsequent alterations.",
-      "art_direction": "Reconstruct the original platform lift using the National Register construction photographs and engineering report Appendix C. Show the triangular truss suspended above an unfinished bowl, with the three concrete towers on surrounding hills and the temporary lifting cables arranged as documented. Check the rigging and phase against the archival photographs. Exclude the later Gregorian dome and finished reflector. Keep the platform silhouette clear in monochrome and maintain quiet upper-right space in both Frame views.",
-      "rating": {
-        "recognition": 5,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 4,
-        "total": 24
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "National Register nomination · Platform assembly, lift and permanent suspension",
-          "url": "https://docs.pr.gov/files/OECH/Lugares%20Historicos/Propiedades%20en%20el%20Registro%20Nacional/Arecibo/Observatorio%20de%20Arecibo.pdf#page=36"
-        },
-        {
-          "name": "Thornton Tomasetti · Original construction photographs and lifting system",
-          "url": "https://www.thorntontomasetti.com/sites/default/files/2022-08/TT-Arecibo-Forensic-Investigation-Report.pdf#page=87"
-        },
-        {
-          "name": "National Academies · Completion, original geometry and later collapse",
-          "url": "https://www.nationalacademies.org/read/26982/chapter/3"
-        },
-        {
-          "name": "NSF environmental impact statement · Formal opening",
-          "url": "https://nsf-gov-resources.nsf.gov/files/Arecibo-FEIS-Appendix-1.pdf#page=179"
-        }
-      ]
-    },
-    {
       "id": "salk-institute-laboratories",
       "name": "Salk Institute Laboratories",
       "location": "La Jolla, California, United States",
@@ -105,6 +65,46 @@
         {
           "name": "Journal of Architecture · Komendant’s truss and service distribution design",
           "url": "https://architecture-farm.com/wp-content/uploads/2026/03/leslie-things-in-their-best-order-2003.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "kansai-international-airport-terminal-1",
+      "name": "Kansai International Airport Terminal 1",
+      "location": "Osaka Bay, Japan",
+      "year": 1994,
+      "story": "Terminal 1’s columns had adjustable bases to compensate for uneven settlement on the reclaimed island. Hydraulic jacks lifted individual columns so crews could add steel shims to hold the adjusted level. The terminal was completed in 1994 and the airport opened on 4 September.",
+      "art_direction": "Use the Arup Journal’s column detail and PIANC’s account to reconstruct a close view of one column base during releveling. Make the hydraulic jacks, their bearing points and the shim stack visible. Use the terminal structure for context. Verify the hardware and construction phase, separate the mechanism from the background in grayscale and reserve quiet upper-right caption space in both Frame views.",
+      "rating": {
+        "recognition": 5,
+        "visual_strength": 3,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 5,
+        "total": 23
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "Arup Journal · Adjustable column bases and jacking detail",
+          "url": "https://www.arup.com/globalassets/downloads/arup-journal/the-arup-journal-1995-issue-1.pdf#page=17"
+        },
+        {
+          "name": "PIANC · Hydraulic jacks and steel shims",
+          "url": "https://www.pianc.org/wp-content/uploads/2023/06/PIANC-History-Book.pdf#page=100"
+        },
+        {
+          "name": "Nikken Sekkei · Passenger terminal completion",
+          "url": "https://www.nikken.co.jp/en/projects/transportation/kansai_international_airport_passenger_terminal_building.html"
+        },
+        {
+          "name": "Kansai Airports · Airport opening",
+          "url": "https://www.kansai-airports.co.jp/en/business/airports-kix/"
         }
       ]
     }

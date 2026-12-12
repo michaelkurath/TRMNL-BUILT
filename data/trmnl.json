@@ -890,6 +890,39 @@
         "wide": "assets/exhibits/expo-67-us-pavilion-wide.jpg",
         "standard": "assets/exhibits/expo-67-us-pavilion-standard.jpg"
       }
+    },
+    {
+      "id": "arecibo-telescope",
+      "name": "Arecibo Telescope",
+      "location": "Arecibo, Puerto Rico",
+      "year": 1963,
+      "sources": [
+        {
+          "name": "National Register nomination · Platform assembly, lift and permanent suspension",
+          "url": "https://docs.pr.gov/files/OECH/Lugares%20Historicos/Propiedades%20en%20el%20Registro%20Nacional/Arecibo/Observatorio%20de%20Arecibo.pdf#page=36"
+        },
+        {
+          "name": "Thornton Tomasetti · Original construction photographs and lifting system",
+          "url": "https://www.thorntontomasetti.com/sites/default/files/2022-08/TT-Arecibo-Forensic-Investigation-Report.pdf#page=87"
+        },
+        {
+          "name": "National Academies · Completion, original geometry and later collapse",
+          "url": "https://www.nationalacademies.org/read/26982/chapter/3"
+        },
+        {
+          "name": "NSF environmental impact statement · Formal opening",
+          "url": "https://nsf-gov-resources.nsf.gov/files/Arecibo-FEIS-Appendix-1.pdf#page=179"
+        }
+      ],
+      "caption": "Temporary cables lifted Arecibo’s triangular feed platform from the floor of the bowl.",
+      "detail": "Crews then attached the permanent cables. The telescope was essentially complete by August 1963 and officially opened on 1 November.",
+      "image_alt": "Artistic reconstruction of Arecibo’s triangular steel platform hanging above the excavated bowl from temporary cables slung between concrete towers.",
+      "artwork": {
+        "landscape": "assets/exhibits/arecibo-telescope-frame-landscape.jpg",
+        "portrait": "assets/exhibits/arecibo-telescope-frame-portrait.jpg",
+        "wide": "assets/exhibits/arecibo-telescope-wide.jpg",
+        "standard": "assets/exhibits/arecibo-telescope-standard.jpg"
+      }
     }
   ]
 }

@@ -33,42 +33,6 @@
       ]
     },
     {
-      "id": "salk-institute-laboratories",
-      "name": "Salk Institute Laboratories",
-      "location": "La Jolla, California, United States",
-      "year": 1967,
-      "story": "Deep concrete Vierendeel trusses span the laboratories without interior columns. Their rectangular openings carry ducts and pipes within accessible service floors. The institute opened in temporary quarters in 1963, researchers moved into the new north laboratories in 1966, and the owner’s timeline records construction completion in 1967.",
-      "art_direction": "Use the historic resource report, original sections and construction photographs to depict one laboratory bay during fit-out. Show a deep concrete truss with rectangular openings carrying partially installed ductwork above a clear laboratory floor. Verify the construction stage and temporary equipment against period evidence. Keep the truss and ductwork distinguishable in grayscale and allow quiet upper-right caption space in both Frame views.",
-      "rating": {
-        "recognition": 4,
-        "visual_strength": 4,
-        "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 23
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "Salk Institute · Temporary opening, first north lab occupancy and construction completion",
-          "url": "https://www.salk.edu/about/history-of-salk/"
-        },
-        {
-          "name": "City of San Diego historic resources report · Concrete Vierendeel trusses and column-free labs",
-          "url": "https://docs.sandiego.gov/councildockets_attach/2008/October/10-21-2008_Item_330_Part_2_of_8.pdf#page=165"
-        },
-        {
-          "name": "Journal of Architecture · Komendant’s truss and service distribution design",
-          "url": "https://architecture-farm.com/wp-content/uploads/2026/03/leslie-things-in-their-best-order-2003.pdf#page=7"
-        }
-      ]
-    },
-    {
       "id": "kansai-international-airport-terminal-1",
       "name": "Kansai International Airport Terminal 1",
       "location": "Osaka Bay, Japan",
@@ -105,6 +69,42 @@
         {
           "name": "Kansai Airports · Airport opening",
           "url": "https://www.kansai-airports.co.jp/en/business/airports-kix/"
+        }
+      ]
+    },
+    {
+      "id": "cn-tower",
+      "name": "CN Tower",
+      "location": "Toronto, Ontario, Canada",
+      "year": 1976,
+      "story": "A Sikorsky S-64E Skycrane nicknamed Olga lifted antenna sections onto the concrete tower for crews to join in place. The mast topped out on 2 April 1975. The tower opened to the public on 26 June 1976.",
+      "art_direction": "Use the operator’s and Toronto archives’ construction photographs to reconstruct one documented 1975 mast lift. Show the S-64E’s open space beneath its narrow fuselage, the suspended mast section and the receiving mast stub above the tower pod. Verify the rigging and sightline against the chosen lift. Keep the section and hook line clear in monochrome and reserve quiet sky at the upper right.",
+      "rating": {
+        "recognition": 5,
+        "visual_strength": 5,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 4,
+        "total": 24
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "CN Tower · Helicopter antenna lifts and public opening",
+          "url": "https://www.cntower.ca/history"
+        },
+        {
+          "name": "Toronto Public Library · Contemporary record of the S-64E lifting the antenna",
+          "url": "https://digitalarchive.tpl.ca/objects/230130/these-three-pilots-are-the-men-who-fly-olga-the-giant-sikor"
+        },
+        {
+          "name": "Library and Archives Canada · Mast completion and opening chronology",
+          "url": "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-QMM-53752&oclc_number=896876294&op=pdf#page=134"
         }
       ]
     }

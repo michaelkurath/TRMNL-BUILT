@@ -923,6 +923,43 @@
         "wide": "assets/exhibits/arecibo-telescope-wide.jpg",
         "standard": "assets/exhibits/arecibo-telescope-standard.jpg"
       }
+    },
+    {
+      "id": "salk-institute-laboratories",
+      "name": "Salk Institute Laboratories",
+      "location": "La Jolla, California, United States",
+      "year": 1967,
+      "sources": [
+        {
+          "name": "Salk Institute · Temporary opening, first north lab occupancy and construction completion",
+          "url": "https://www.salk.edu/about/history-of-salk/"
+        },
+        {
+          "name": "City of San Diego historic resources report · Concrete Vierendeel trusses and column-free labs",
+          "url": "https://docs.sandiego.gov/councildockets_attach/2008/October/10-21-2008_Item_330_Part_2_of_8.pdf#page=165"
+        },
+        {
+          "name": "Journal of Architecture · Komendant’s truss and service distribution design",
+          "url": "https://architecture-farm.com/wp-content/uploads/2026/03/leslie-things-in-their-best-order-2003.pdf#page=7"
+        },
+        {
+          "name": "Universidad de la República · 1964 contractor photograph of the north laboratory pipe space",
+          "url": "https://eva.fadu.edu.uy/pluginfile.php/1186/mod_folder/content/0/06%20Instituto%20Salk/An%C3%A1lisis%20de%20obra_Laboratorios%20Salk%20-%20Louis%20I.%20Kahn.pdf#page=41"
+        },
+        {
+          "name": "Louis I. Kahn Collection · HVAC fit-out photograph, reproduced as Figure 4 in The Journal of Architecture",
+          "url": "https://architecture-farm.com/wp-content/uploads/2026/03/leslie-things-in-their-best-order-2003.pdf#page=9"
+        }
+      ],
+      "caption": "Ducts pass through deep concrete trusses, leaving the labs below free of interior columns.",
+      "detail": "The trusses form walk-in service floors. Researchers moved into the new north labs in 1966, a year before the institute records construction as complete.",
+      "image_alt": "Artistic reconstruction of the Salk Institute during fit-out, with a metal duct passing through a rectangular opening in a concrete truss.",
+      "artwork": {
+        "landscape": "assets/exhibits/salk-institute-laboratories-frame-landscape.jpg",
+        "portrait": "assets/exhibits/salk-institute-laboratories-frame-portrait.jpg",
+        "wide": "assets/exhibits/salk-institute-laboratories-wide.jpg",
+        "standard": "assets/exhibits/salk-institute-laboratories-standard.jpg"
+      }
     }
   ]
 }

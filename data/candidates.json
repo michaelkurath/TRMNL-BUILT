@@ -73,19 +73,19 @@
       ]
     },
     {
-      "id": "cn-tower",
-      "name": "CN Tower",
-      "location": "Toronto, Ontario, Canada",
-      "year": 1976,
-      "story": "A Sikorsky S-64E Skycrane nicknamed Olga lifted antenna sections onto the concrete tower for crews to join in place. The mast topped out on 2 April 1975. The tower opened to the public on 26 June 1976.",
-      "art_direction": "Use the operator’s and Toronto archives’ construction photographs to reconstruct one documented 1975 mast lift. Show the S-64E’s open space beneath its narrow fuselage, the suspended mast section and the receiving mast stub above the tower pod. Verify the rigging and sightline against the chosen lift. Keep the section and hook line clear in monochrome and reserve quiet sky at the upper right.",
+      "id": "ingalls-rink",
+      "name": "David S. Ingalls Rink",
+      "location": "New Haven, Connecticut, United States",
+      "year": 1958,
+      "story": "A longitudinal reinforced-concrete arch carries a cable net that supports the curved timber roof, leaving the ice free of interior columns. The rink was completed in 1958, hosted its first intercollegiate game on 3 December that year, and was dedicated in 1959.",
+      "art_direction": "Use the dated construction photographs in Yale’s Saarinen archive to choose a stage during roof installation. Show the single longitudinal concrete spine, the tensioned cable network descending toward the curved side walls and a partially installed area of timber roof. Check cable anchorage and temporary works against the chosen image. Keep the cables readable in grayscale and reserve quiet upper-right space for the Frame caption.",
       "rating": {
-        "recognition": 5,
+        "recognition": 4,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 4,
-        "total": 24
+        "total": 23
       },
       "review": {
         "fact_check": true,
@@ -95,16 +95,16 @@
       },
       "sources": [
         {
-          "name": "CN Tower · Helicopter antenna lifts and public opening",
-          "url": "https://www.cntower.ca/history"
+          "name": "Yale Athletics · First intercollegiate game and dedication",
+          "url": "https://yalebulldogs.com/facilities/ingalls-rink/12"
         },
         {
-          "name": "Toronto Public Library · Contemporary record of the S-64E lifting the antenna",
-          "url": "https://digitalarchive.tpl.ca/objects/230130/these-three-pilots-are-the-men-who-fly-olga-the-giant-sikor"
+          "name": "Yale University Library · Saarinen collection, cable suspension and construction photographs",
+          "url": "https://ead-pdfs.library.yale.edu/4418.pdf#page=109"
         },
         {
-          "name": "Library and Archives Canada · Mast completion and opening chronology",
-          "url": "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-QMM-53752&oclc_number=896876294&op=pdf#page=134"
+          "name": "DOCOMOMO US · Completion, cable net and timber roof",
+          "url": "https://www.docomomo-us.org/register/davis-s-ingalls-hockey-rink"
         }
       ]
     }

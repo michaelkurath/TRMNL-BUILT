@@ -960,6 +960,35 @@
         "wide": "assets/exhibits/salk-institute-laboratories-wide.jpg",
         "standard": "assets/exhibits/salk-institute-laboratories-standard.jpg"
       }
+    },
+    {
+      "id": "cn-tower",
+      "name": "CN Tower",
+      "location": "Toronto, Ontario, Canada",
+      "year": 1976,
+      "sources": [
+        {
+          "name": "CN Tower · Helicopter antenna lifts and public opening",
+          "url": "https://www.cntower.ca/history"
+        },
+        {
+          "name": "Toronto Public Library · Contemporary record of the S-64E lifting the antenna",
+          "url": "https://digitalarchive.tpl.ca/objects/230130/these-three-pilots-are-the-men-who-fly-olga-the-giant-sikor"
+        },
+        {
+          "name": "Library and Archives Canada · Mast completion and opening chronology",
+          "url": "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-QMM-53752&oclc_number=896876294&op=pdf#page=134"
+        }
+      ],
+      "caption": "A Sikorsky Skycrane lifted the CN Tower’s antenna mast into place, section by section.",
+      "detail": "Crews topped out the mast on 2 April 1975. The tower opened to the public on 26 June 1976.",
+      "image_alt": "Artistic reconstruction of an orange Sikorsky Skycrane positioning an antenna section at the top of the unfinished CN Tower mast.",
+      "artwork": {
+        "landscape": "assets/exhibits/cn-tower-frame-landscape.jpg",
+        "portrait": "assets/exhibits/cn-tower-frame-portrait.jpg",
+        "wide": "assets/exhibits/cn-tower-wide.jpg",
+        "standard": "assets/exhibits/cn-tower-standard.jpg"
+      }
     }
   ]
 }

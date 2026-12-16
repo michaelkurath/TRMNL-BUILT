@@ -989,6 +989,39 @@
         "wide": "assets/exhibits/cn-tower-wide.jpg",
         "standard": "assets/exhibits/cn-tower-standard.jpg"
       }
+    },
+    {
+      "id": "ingalls-rink",
+      "name": "David S. Ingalls Rink",
+      "location": "New Haven, Connecticut, United States",
+      "year": 1958,
+      "sources": [
+        {
+          "name": "Yale Athletics · First intercollegiate game and dedication",
+          "url": "https://yalebulldogs.com/facilities/ingalls-rink/12"
+        },
+        {
+          "name": "Yale University Library · Saarinen collection, cable suspension and construction photographs",
+          "url": "https://ead-pdfs.library.yale.edu/4418.pdf#page=109"
+        },
+        {
+          "name": "DOCOMOMO US · Completion, cable net and timber roof",
+          "url": "https://www.docomomo-us.org/register/davis-s-ingalls-hockey-rink"
+        },
+        {
+          "name": "Library of Congress · Balthazar Korab construction photograph",
+          "url": "https://www.loc.gov/item/2018673371/"
+        }
+      ],
+      "caption": "Steel cables hung the timber roof from a concrete spine, leaving the rink column-free.",
+      "detail": "The cables span from the central arch to the curved side walls. Yale hosted its first intercollegiate game on 3 December 1958 and dedicated the rink in 1959.",
+      "image_alt": "Artistic reconstruction of Ingalls Rink under construction, with roof cables stretched from the concrete arch to the perimeter walls above unfinished seating.",
+      "artwork": {
+        "landscape": "assets/exhibits/ingalls-rink-frame-landscape.jpg",
+        "portrait": "assets/exhibits/ingalls-rink-frame-portrait.jpg",
+        "wide": "assets/exhibits/ingalls-rink-wide.jpg",
+        "standard": "assets/exhibits/ingalls-rink-standard.jpg"
+      }
     }
   ]
 }

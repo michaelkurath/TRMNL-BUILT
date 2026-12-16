@@ -73,12 +73,12 @@
       ]
     },
     {
-      "id": "ingalls-rink",
-      "name": "David S. Ingalls Rink",
-      "location": "New Haven, Connecticut, United States",
-      "year": 1958,
-      "story": "A longitudinal reinforced-concrete arch carries a cable net that supports the curved timber roof, leaving the ice free of interior columns. The rink was completed in 1958, hosted its first intercollegiate game on 3 December that year, and was dedicated in 1959.",
-      "art_direction": "Use the dated construction photographs in Yale’s Saarinen archive to choose a stage during roof installation. Show the single longitudinal concrete spine, the tensioned cable network descending toward the curved side walls and a partially installed area of timber roof. Check cable anchorage and temporary works against the chosen image. Keep the cables readable in grayscale and reserve quiet upper-right space for the Frame caption.",
+      "id": "maeslant-barrier",
+      "name": "Maeslant Barrier",
+      "location": "Hook of Holland, Netherlands",
+      "year": 1997,
+      "story": "A floating crane lowered each assembled 10-metre steel ball joint onto its lower bearing shells. The joints let the gates swing across the waterway and sink into place. The barrier was completed in 1997 and first closed during a storm in November 2007.",
+      "art_direction": "Reconstruct the documented floating-crane lift in Figure 10 of the Rijkswaterstaat construction report. Show the green joint above its lower shells, the concrete foundation and the lifting lines from the crane. Check the joint geometry, crane, rigging and stage against the photograph. Keep the ball and seat distinct in monochrome and leave quiet upper-right space for captions.",
       "rating": {
         "recognition": 4,
         "visual_strength": 5,
@@ -95,16 +95,20 @@
       },
       "sources": [
         {
-          "name": "Yale Athletics · First intercollegiate game and dedication",
-          "url": "https://yalebulldogs.com/facilities/ingalls-rink/12"
+          "name": "Rijkswaterstaat · Completion, joint size and gate movement",
+          "url": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/maeslant-barrier"
         },
         {
-          "name": "Yale University Library · Saarinen collection, cable suspension and construction photographs",
-          "url": "https://ead-pdfs.library.yale.edu/4418.pdf#page=109"
+          "name": "Rijkswaterstaat technical report · Joint manufacture and floating-crane lift, Figure 10",
+          "url": "https://repository.tudelft.nl/file/File_5527d14d-f3f8-40ec-a937-746648846e13#page=12"
         },
         {
-          "name": "DOCOMOMO US · Completion, cable net and timber roof",
-          "url": "https://www.docomomo-us.org/register/davis-s-ingalls-hockey-rink"
+          "name": "Watersnoodmuseum · Build chronology and gate joints",
+          "url": "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/maeslant-storm-surge-barrier"
+        },
+        {
+          "name": "Rijkswaterstaat storm surge report · First storm closure, November 2007",
+          "url": "https://open.rijkswaterstaat.nl/%4048879/verslag-stormvloed-9-november-2007-sr88/"
         }
       ]
     }

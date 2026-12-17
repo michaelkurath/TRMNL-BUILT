@@ -1022,6 +1022,43 @@
         "wide": "assets/exhibits/ingalls-rink-wide.jpg",
         "standard": "assets/exhibits/ingalls-rink-standard.jpg"
       }
+    },
+    {
+      "id": "maeslant-barrier",
+      "name": "Maeslant Barrier",
+      "location": "Hook of Holland, Netherlands",
+      "year": 1997,
+      "sources": [
+        {
+          "name": "Rijkswaterstaat · Completion, joint size and gate movement",
+          "url": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/maeslant-barrier"
+        },
+        {
+          "name": "Rijkswaterstaat technical report · Joint manufacture and floating-crane lift, Figure 10",
+          "url": "https://repository.tudelft.nl/file/File_5527d14d-f3f8-40ec-a937-746648846e13#page=12"
+        },
+        {
+          "name": "Watersnoodmuseum · Build chronology and gate joints",
+          "url": "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/maeslant-storm-surge-barrier"
+        },
+        {
+          "name": "Rijkswaterstaat storm surge report · First storm closure, November 2007",
+          "url": "https://open.rijkswaterstaat.nl/%4048879/verslag-stormvloed-9-november-2007-sr88/"
+        },
+        {
+          "name": "Rijkswaterstaat procurement specification · 10 May 1997 inauguration",
+          "url": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/308944/documenten/9883549/content#page=10"
+        }
+      ],
+      "caption": "A floating crane lowered the Maeslant Barrier’s 10-metre steel ball joints into place.",
+      "detail": "The joints let each gate swing and sink. The barrier was inaugurated in May 1997 and first closed during a storm in November 2007.",
+      "image_alt": "Artistic reconstruction of a floating crane lowering a green steel ball joint above its bearing at the Maeslant Barrier.",
+      "artwork": {
+        "landscape": "assets/exhibits/maeslant-barrier-frame-landscape.jpg",
+        "portrait": "assets/exhibits/maeslant-barrier-frame-portrait.jpg",
+        "wide": "assets/exhibits/maeslant-barrier-wide.jpg",
+        "standard": "assets/exhibits/maeslant-barrier-standard.jpg"
+      }
     }
   ]
 }

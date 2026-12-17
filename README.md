@@ -46,6 +46,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Salk Institute Laboratories | Concrete Vierendeel trusses carry services above column-free labs |
 | CN Tower | Sikorsky Skycrane lifted the antenna mast in sections |
 | David S. Ingalls Rink | Concrete spine and suspended cables carry the timber roof |
+| Maeslant Barrier | Floating crane installed 10-metre steel ball joints |
 
 ## Install BUILT
 

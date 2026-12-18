@@ -1059,6 +1059,47 @@
         "wide": "assets/exhibits/maeslant-barrier-wide.jpg",
         "standard": "assets/exhibits/maeslant-barrier-standard.jpg"
       }
+    },
+    {
+      "id": "twa-flight-center",
+      "name": "TWA Flight Center",
+      "location": "Queens, New York, United States",
+      "year": 1962,
+      "sources": [
+        {
+          "name": "New York City Landmarks Preservation Commission · Shoring grid and official opening",
+          "url": "https://s-media.nyc.gov/agencies/lpc/lp/1915.pdf#page=7"
+        },
+        {
+          "name": "Yale University Library · Eero Saarinen archive, uninterrupted shell pours",
+          "url": "https://ead-pdfs.library.yale.edu/4418.pdf#page=100"
+        },
+        {
+          "name": "Port Authority of New York and New Jersey · Four concrete vaults and May 1962 opening",
+          "url": "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/TWA-Flight-Cente-EA-FONSI-ROD-083116.pdf#page=151"
+        },
+        {
+          "name": "Architectural Forum, December 1960 · Contemporary construction coverage",
+          "url": "https://www.usmodernist.org/AF/AF-1960-12.PDF#page=104"
+        },
+        {
+          "name": "The New York Times, April 1962 · Passenger access before the formal opening",
+          "url": "https://www.nytimes.com/1962/04/22/archives/unfinished-twa-terminal-is-an-elegant-causeway-travelers-use-it-to.html"
+        },
+        {
+          "name": "Architectural Forum, August 1960 · Pipe shoring, wood formwork and construction photographs",
+          "url": "https://www.usmodernist.org/AF/AF-1960-08.pdf#page=94"
+        }
+      ],
+      "caption": "Steel-pipe shores held the curved forms for the TWA Flight Center’s concrete roof.",
+      "detail": "Crews poured each of the four shells in one session. Passengers used part of the terminal during fit-out before the official opening in May 1962.",
+      "image_alt": "Artistic reconstruction of the TWA Flight Center under construction, showing pipe shores and timber formwork beneath a curved concrete shell.",
+      "artwork": {
+        "landscape": "assets/exhibits/twa-flight-center-frame-landscape.jpg",
+        "portrait": "assets/exhibits/twa-flight-center-frame-portrait.jpg",
+        "wide": "assets/exhibits/twa-flight-center-wide.jpg",
+        "standard": "assets/exhibits/twa-flight-center-standard.jpg"
+      }
     }
   ]
 }

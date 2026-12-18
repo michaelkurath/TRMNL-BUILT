@@ -73,19 +73,19 @@
       ]
     },
     {
-      "id": "twa-flight-center",
-      "name": "TWA Flight Center",
-      "location": "Queens, New York, United States",
-      "year": 1962,
-      "story": "Crews built a grid of steel-pipe shores to hold the curved roof formwork and poured each of the four reinforced-concrete shells in one continuous session. Passengers used part of the unfinished terminal before its official opening in May 1962.",
-      "art_direction": "Use contemporary Architectural Forum construction photographs and the Saarinen archive to reconstruct one shell during formwork removal. Make the curved concrete shell edge and remaining steel-pipe shoring legible, with shoring still supporting adjacent formwork only where the archival image shows it. Exclude later additions and the hotel conversion. Reserve quiet upper-right space in both Frame views and preserve contrast in the grayscale crops.",
+      "id": "temppeliaukio-church",
+      "name": "Temppeliaukio Church",
+      "location": "Helsinki, Finland",
+      "year": 1969,
+      "story": "Crews excavated the church hall into granite and kept the rough bedrock walls exposed. Radial concrete beams carry the copper-lined dome onto a quarried-stone wall bearing on the rock, with glazing between the beams. The church was completed in 1969 and inaugurated on 28 September.",
+      "art_direction": "Verify the original roof erection sequence against construction photographs and sections. Reconstruct the stage when radial concrete beams run between the shallow dome and the irregular perimeter wall above the excavated granite. Show the open daylight band between beams and use period temporary supports only where documented. Keep the beam and rock junction distinct in grayscale and leave quiet upper-right caption space.",
       "rating": {
         "recognition": 4,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 4,
-        "total": 23
+        "catalogue_fit": 5,
+        "total": 24
       },
       "review": {
         "fact_check": true,
@@ -95,24 +95,20 @@
       },
       "sources": [
         {
-          "name": "New York City Landmarks Preservation Commission · Shoring grid and official opening",
-          "url": "https://s-media.nyc.gov/agencies/lpc/lp/1915.pdf#page=7"
+          "name": "Helsinki parishes · Inauguration on 28 September 1969",
+          "url": "https://www.helsinginseurakunnat.fi/artikkelit/touristinformation"
         },
         {
-          "name": "Yale University Library · Eero Saarinen archive, uninterrupted shell pours",
-          "url": "https://ead-pdfs.library.yale.edu/4418.pdf#page=100"
+          "name": "Docomomo Finland · Rock excavation, radial beams, dome and glazing",
+          "url": "https://en.docomomo.fi/projects/temppeliaukio-church/"
         },
         {
-          "name": "Port Authority of New York and New Jersey · Four concrete vaults and May 1962 opening",
-          "url": "https://www.panynj.gov/content/dam/port-authority/about/studies-and-reports-pdfs/TWA-Flight-Cente-EA-FONSI-ROD-083116.pdf#page=151"
+          "name": "City of Helsinki · Completed church and structure",
+          "url": "https://www.myhelsinki.fi/places/temppeliaukio-church/"
         },
         {
-          "name": "Architectural Forum, December 1960 · Contemporary construction coverage",
-          "url": "https://www.usmodernist.org/AF/AF-1960-12.PDF#page=104"
-        },
-        {
-          "name": "The New York Times, April 1962 · Passenger access before the formal opening",
-          "url": "https://www.nytimes.com/1962/04/22/archives/unfinished-twa-terminal-is-an-elegant-causeway-travelers-use-it-to.html"
+          "name": "Finnish Heritage Agency · Construction and completion in 1969",
+          "url": "https://museovirasto-craft-assets-production.s3.eu-north-1.amazonaws.com/Arkisto-ja-kokoelmapalvelut/Julkaisut/Suomalaista_kirkkoarkkitehtuuria_1917-1970.pdf#page=130"
         }
       ]
     }

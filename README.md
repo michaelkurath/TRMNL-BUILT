@@ -47,6 +47,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | CN Tower | Sikorsky Skycrane lifted the antenna mast in sections |
 | David S. Ingalls Rink | Concrete spine and suspended cables carry the timber roof |
 | Maeslant Barrier | Floating crane installed 10-metre steel ball joints |
+| TWA Flight Center | Steel-pipe shoring held the curved formwork for four concrete roof shells |
 
 ## Install BUILT
 

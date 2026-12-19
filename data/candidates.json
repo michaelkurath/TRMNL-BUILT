@@ -73,19 +73,19 @@
       ]
     },
     {
-      "id": "temppeliaukio-church",
-      "name": "Temppeliaukio Church",
-      "location": "Helsinki, Finland",
-      "year": 1969,
-      "story": "Crews excavated the church hall into granite and kept the rough bedrock walls exposed. Radial concrete beams carry the copper-lined dome onto a quarried-stone wall bearing on the rock, with glazing between the beams. The church was completed in 1969 and inaugurated on 28 September.",
-      "art_direction": "Verify the original roof erection sequence against construction photographs and sections. Reconstruct the stage when radial concrete beams run between the shallow dome and the irregular perimeter wall above the excavated granite. Show the open daylight band between beams and use period temporary supports only where documented. Keep the beam and rock junction distinct in grayscale and leave quiet upper-right caption space.",
+      "id": "pont-du-gard",
+      "name": "Pont du Gard",
+      "location": "Vers-Pont-du-Gard, France",
+      "year": 50,
+      "story": "Roman builders supported the central stone arch over the Gardon on temporary timber centering while setting its wedge-shaped blocks. The three-tier bridge formed part of the aqueduct built around AD 50 to supply Nîmes.",
+      "art_direction": "Use the site museum’s explanation and the documented masonry to reconstruct the central lower arch before closure, with partly set limestone voussoirs supported by curved timber ribs. Use Choisy’s historical drawing as an interpretive reference and check its bearing points against the extant stonework. Show the upper tiers only where consistent with the chosen stage. Keep the timber support distinct in grayscale and reserve quiet upper-right sky for the captions.",
       "rating": {
-        "recognition": 4,
+        "recognition": 5,
         "visual_strength": 5,
         "story_strength": 5,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 24
+        "evidence_clarity": 4,
+        "catalogue_fit": 4,
+        "total": 23
       },
       "review": {
         "fact_check": true,
@@ -95,20 +95,20 @@
       },
       "sources": [
         {
-          "name": "Helsinki parishes · Inauguration on 28 September 1969",
-          "url": "https://www.helsinginseurakunnat.fi/artikkelit/touristinformation"
+          "name": "Site du Pont du Gard · Timber centering of the central arch",
+          "url": "https://pontdugard.fr/en/world-heritage-unesco"
         },
         {
-          "name": "Docomomo Finland · Rock excavation, radial beams, dome and glazing",
-          "url": "https://en.docomomo.fi/projects/temppeliaukio-church/"
+          "name": "Site du Pont du Gard · Approximate construction date and water supply to Nîmes",
+          "url": "https://pontdugard.fr/en/discover/history"
         },
         {
-          "name": "City of Helsinki · Completed church and structure",
-          "url": "https://www.myhelsinki.fi/places/temppeliaukio-church/"
+          "name": "UNESCO World Heritage Centre · Surviving three-tier aqueduct and masonry",
+          "url": "https://whc.unesco.org/en/list/344/"
         },
         {
-          "name": "Finnish Heritage Agency · Construction and completion in 1969",
-          "url": "https://museovirasto-craft-assets-production.s3.eu-north-1.amazonaws.com/Arkisto-ja-kokoelmapalvelut/Julkaisut/Suomalaista_kirkkoarkkitehtuuria_1917-1970.pdf#page=130"
+          "name": "Anne Coste and Joël Sakarovitch · Choisy’s reconstruction of the centering, Figure 1",
+          "url": "https://www.histoireconstruction.fr/wp-content/uploads/2015/09/Sakarovitch_2004_Coste_Construction-History.pdf#page=3"
         }
       ]
     }

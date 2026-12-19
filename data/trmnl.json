@@ -1141,6 +1141,43 @@
         "wide": "assets/exhibits/temppeliaukio-church-wide.jpg",
         "standard": "assets/exhibits/temppeliaukio-church-standard.jpg"
       }
+    },
+    {
+      "id": "pont-du-gard",
+      "name": "Pont du Gard",
+      "location": "Vers-Pont-du-Gard, France",
+      "year": 50,
+      "sources": [
+        {
+          "name": "Site du Pont du Gard · Timber centering of the central arch",
+          "url": "https://pontdugard.fr/en/world-heritage-unesco"
+        },
+        {
+          "name": "Site du Pont du Gard · Approximate construction date and water supply to Nîmes",
+          "url": "https://pontdugard.fr/en/discover/history"
+        },
+        {
+          "name": "UNESCO World Heritage Centre · Surviving three-tier aqueduct and masonry",
+          "url": "https://whc.unesco.org/en/list/344/"
+        },
+        {
+          "name": "Anne Coste and Joël Sakarovitch · Choisy’s reconstruction of the centering, Figure 1",
+          "url": "https://www.histoireconstruction.fr/wp-content/uploads/2015/09/Sakarovitch_2004_Coste_Construction-History.pdf#page=3"
+        },
+        {
+          "name": "Site du Pont du Gard · UNESCO management plan, centering supports on surviving masonry",
+          "url": "https://pontdugard.fr/sites/default/files/2023-06/PlanGestionUNESCO.pdf#page=57"
+        }
+      ],
+      "caption": "Projecting stones supported timber centering while Roman builders laid the arch blocks.",
+      "detail": "The curved frames held the wedge-shaped stones until each arch closed. The bridge carried the Nîmes aqueduct, built around AD 50.",
+      "image_alt": "Artistic reconstruction of Pont du Gard under construction, showing unfinished limestone arches resting on curved timber centering.",
+      "artwork": {
+        "landscape": "assets/exhibits/pont-du-gard-frame-landscape.jpg",
+        "portrait": "assets/exhibits/pont-du-gard-frame-portrait.jpg",
+        "wide": "assets/exhibits/pont-du-gard-wide.jpg",
+        "standard": "assets/exhibits/pont-du-gard-standard.jpg"
+      }
     }
   ]
 }

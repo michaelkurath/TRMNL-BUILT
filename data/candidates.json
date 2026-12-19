@@ -73,18 +73,18 @@
       ]
     },
     {
-      "id": "pont-du-gard",
-      "name": "Pont du Gard",
-      "location": "Vers-Pont-du-Gard, France",
-      "year": 50,
-      "story": "Roman builders supported the central stone arch over the Gardon on temporary timber centering while setting its wedge-shaped blocks. The three-tier bridge formed part of the aqueduct built around AD 50 to supply Nîmes.",
-      "art_direction": "Use the site museum’s explanation and the documented masonry to reconstruct the central lower arch before closure, with partly set limestone voussoirs supported by curved timber ribs. Use Choisy’s historical drawing as an interpretive reference and check its bearing points against the extant stonework. Show the upper tiers only where consistent with the chosen stage. Keep the timber support distinct in grayscale and reserve quiet upper-right sky for the captions.",
+      "id": "mont-saint-michel-access-bridge",
+      "name": "Mont-Saint-Michel Access Bridge",
+      "location": "Mont-Saint-Michel, France",
+      "year": 2015,
+      "story": "Crews set individually sized precast deck slabs onto slender steel framing. Welded shear studs and cast-in-place joints made the concrete and steel act together. Pedestrians began using the bridge on 22 July 2014. The architect records completion of the access project in February 2015.",
+      "art_direction": "Use Figure 17 in the AFGC construction paper to reconstruct a slab being set on a steel span at low tide. Show the unfinished strip, shear studs or exposed reinforcement at the joint in the foreground, paired slender columns beneath and the island at the far end. Match the lifting equipment and site staging to the photograph. Preserve contrast in monochrome and quiet upper-right caption space.",
       "rating": {
         "recognition": 5,
-        "visual_strength": 5,
-        "story_strength": 5,
-        "evidence_clarity": 4,
-        "catalogue_fit": 4,
+        "visual_strength": 4,
+        "story_strength": 4,
+        "evidence_clarity": 5,
+        "catalogue_fit": 5,
         "total": 23
       },
       "review": {
@@ -95,20 +95,20 @@
       },
       "sources": [
         {
-          "name": "Site du Pont du Gard · Timber centering of the central arch",
-          "url": "https://pontdugard.fr/en/world-heritage-unesco"
+          "name": "AFGC construction paper · Precast slab placement and composite joints",
+          "url": "https://www.afgc.asso.fr/app/uploads/2015/09/D-09-Pont-semi-integral-du-Mont-Saint-Michel.pdf"
         },
         {
-          "name": "Site du Pont du Gard · Approximate construction date and water supply to Nîmes",
-          "url": "https://pontdugard.fr/en/discover/history"
+          "name": "Schlaich Bergermann Partner · Slender steel supports and concrete deck",
+          "url": "https://www.sbp.de/fr/projet/ouvrage-dacces-du-mont-saint-michel/"
         },
         {
-          "name": "UNESCO World Heritage Centre · Surviving three-tier aqueduct and masonry",
-          "url": "https://whc.unesco.org/en/list/344/"
+          "name": "Dietmar Feichtinger Architectes · Access project completion",
+          "url": "https://feichtingerarchitects.com/les-projets/067_mont-saint-michel/"
         },
         {
-          "name": "Anne Coste and Joël Sakarovitch · Choisy’s reconstruction of the centering, Figure 1",
-          "url": "https://www.histoireconstruction.fr/wp-content/uploads/2015/09/Sakarovitch_2004_Coste_Construction-History.pdf#page=3"
+          "name": "Le Monde · Pedestrian opening on 22 July 2014",
+          "url": "https://www.lemonde.fr/culture/article/2014/07/23/la-passerelle-du-mont-saint-michel-est-ouverte_4461458_3246.html"
         }
       ]
     }

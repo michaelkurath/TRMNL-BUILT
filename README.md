@@ -49,6 +49,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Maeslant Barrier | Floating crane installed 10-metre steel ball joints |
 | TWA Flight Center | Steel-pipe shoring held the curved formwork for four concrete roof shells |
 | Temppeliaukio Church | Radial concrete beams carry the dome to a stone wall on bedrock |
+| Pont du Gard | Projecting masonry supported timber centering for the stone arches |
 
 ## Install BUILT
 

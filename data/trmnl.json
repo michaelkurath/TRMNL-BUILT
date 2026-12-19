@@ -1100,6 +1100,47 @@
         "wide": "assets/exhibits/twa-flight-center-wide.jpg",
         "standard": "assets/exhibits/twa-flight-center-standard.jpg"
       }
+    },
+    {
+      "id": "temppeliaukio-church",
+      "name": "Temppeliaukio Church",
+      "location": "Helsinki, Finland",
+      "year": 1969,
+      "sources": [
+        {
+          "name": "Helsinki parishes · Inauguration on 28 September 1969",
+          "url": "https://www.helsinginseurakunnat.fi/artikkelit/touristinformation"
+        },
+        {
+          "name": "Docomomo Finland · Rock excavation, radial beams, dome and glazing",
+          "url": "https://en.docomomo.fi/projects/temppeliaukio-church/"
+        },
+        {
+          "name": "City of Helsinki · Completed church and structure",
+          "url": "https://www.myhelsinki.fi/places/temppeliaukio-church/"
+        },
+        {
+          "name": "Finnish Heritage Agency · Construction and completion in 1969",
+          "url": "https://museovirasto-craft-assets-production.s3.eu-north-1.amazonaws.com/Arkisto-ja-kokoelmapalvelut/Julkaisut/Suomalaista_kirkkoarkkitehtuuria_1917-1970.pdf#page=130"
+        },
+        {
+          "name": "Helsinki City Museum · Aulis Ryyppö construction photograph reproduced by Helsinki parishes",
+          "url": "https://www.helsinginseurakunnat.fi/material/attachments/jJSRVs1u3/too-kausiesite_syksy2019_final.pdf#page=39"
+        },
+        {
+          "name": "Timo and Tuomo Suomalainen · Dome and quarry-stone junction section",
+          "url": "https://www.e-periodica.ch/cntmng?bot=1&pid=buw-001%3A1973%3A27%3A%3A1924#page=2"
+        }
+      ],
+      "caption": "Radial concrete beams carry the copper-lined dome to a stone wall resting on bedrock.",
+      "detail": "The beams span the glazed band above the excavated granite hall. The completed church was inaugurated on 28 September 1969.",
+      "image_alt": "Artistic reconstruction of the Temppeliaukio Church construction site with radial concrete beams between the shallow dome and the rough stone perimeter.",
+      "artwork": {
+        "landscape": "assets/exhibits/temppeliaukio-church-frame-landscape.jpg",
+        "portrait": "assets/exhibits/temppeliaukio-church-frame-portrait.jpg",
+        "wide": "assets/exhibits/temppeliaukio-church-wide.jpg",
+        "standard": "assets/exhibits/temppeliaukio-church-standard.jpg"
+      }
     }
   ]
 }

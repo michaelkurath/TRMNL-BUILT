@@ -73,19 +73,19 @@
       ]
     },
     {
-      "id": "transamerica-pyramid",
-      "name": "Transamerica Pyramid",
-      "location": "San Francisco, United States",
-      "year": 1972,
-      "story": "Built around the tower perimeter between the second and fifth floors, a tubular steel space truss transferred lateral loads from the tapered upper frame through horizontal bracing into the first-story frames. The tower was completed in 1972. Its first tenant, Crocker Bank, held a public open house in November.",
-      "art_direction": "Use the floor and elevation drawings in the NIST-hosted study to reconstruct the exposed steel frame at the base before cladding. Show how the sloping perimeter diagonals meet the second-floor horizontal bracing. Check period construction photographs for the erection stage and lifting equipment. Keep the diagonal bays readable at display distance and reserve quiet sky at upper right.",
+      "id": "vitra-fire-station",
+      "name": "Vitra Fire Station",
+      "location": "Weil am Rhein, Germany",
+      "year": 1993,
+      "story": "Crews cast the angular reinforced-concrete walls and canopy on site. A wall beam spanned 32 metres across the fire-engine bays and supported the projecting canopy. The fire station was completed in 1993 and later became an exhibition venue.",
+      "art_direction": "Use the architect’s sections and project description to reconstruct the garage canopy during formwork removal. Show the long exposed concrete wall beam and one supported section of the sharply angled canopy. Check archival evidence before choosing the temporary shoring and casting sequence. Preserve clear silhouettes in grayscale and quiet sky at upper right.",
       "rating": {
-        "recognition": 5,
+        "recognition": 4,
         "visual_strength": 4,
         "story_strength": 4,
         "evidence_clarity": 5,
         "catalogue_fit": 5,
-        "total": 23
+        "total": 22
       },
       "review": {
         "fact_check": true,
@@ -95,24 +95,16 @@
       },
       "sources": [
         {
-          "name": "US Geological Survey · Completion and tubular perimeter truss",
-          "url": "https://pubs.usgs.gov/of/1989/0568/report.pdf#page=10"
+          "name": "Vitra · 1993 fire station, casting on site and later exhibition use",
+          "url": "https://www.vitra.com/en-us/campus/architecture/architecture-fire-station"
         },
         {
-          "name": "NIST NEHRP archive · Structural load path and frame drawings",
-          "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB83204339.pdf#page=141"
+          "name": "Zaha Hadid project description · Reinforced concrete, garage span and canopy",
+          "url": "https://webarchive.ars.electronica.art/en/archiv_files/19941/E1994a_064.pdf"
         },
         {
-          "name": "San Francisco Board of Supervisors · Original construction and surviving base truss",
-          "url": "https://media.api.sf.gov/documents/r0246-26.pdf#page=1"
-        },
-        {
-          "name": "San Francisco Chronicle · Dated construction photographs",
-          "url": "https://www.sfchronicle.com/oursf/article/Transamerica-Pyramid-sf-17154748.php"
-        },
-        {
-          "name": "San Francisco Chronicle · First tenant and 1972 public open house",
-          "url": "https://www.sfchronicle.com/projects/2022/sf-transamerica-pyramid/"
+          "name": "Vitra Design Museum · Cast-in-place shell construction",
+          "url": "https://www.design-museum.de/en/information/vitra-campus.html"
         }
       ]
     }

@@ -1219,6 +1219,51 @@
         "wide": "assets/exhibits/mont-saint-michel-access-bridge-wide.jpg",
         "standard": "assets/exhibits/mont-saint-michel-access-bridge-standard.jpg"
       }
+    },
+    {
+      "id": "transamerica-pyramid",
+      "name": "Transamerica Pyramid",
+      "location": "San Francisco, United States",
+      "year": 1972,
+      "sources": [
+        {
+          "name": "US Geological Survey · Completion and tubular perimeter truss",
+          "url": "https://pubs.usgs.gov/of/1989/0568/report.pdf#page=10"
+        },
+        {
+          "name": "NIST NEHRP archive · Structural load path and frame drawings",
+          "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB83204339.pdf#page=141"
+        },
+        {
+          "name": "San Francisco Board of Supervisors · Original construction and surviving base truss",
+          "url": "https://media.api.sf.gov/documents/r0246-26.pdf#page=1"
+        },
+        {
+          "name": "San Francisco Chronicle · Dated construction photographs",
+          "url": "https://www.sfchronicle.com/oursf/article/Transamerica-Pyramid-sf-17154748.php"
+        },
+        {
+          "name": "San Francisco Chronicle · First tenant and 1972 public open house",
+          "url": "https://www.sfchronicle.com/projects/2022/sf-transamerica-pyramid/"
+        },
+        {
+          "name": "USGS Professional Paper 1552-C · Base geometry and transfer truss",
+          "url": "https://pubs.usgs.gov/pp/pp1552/pp1552c/pp1552c.pdf#page=22"
+        },
+        {
+          "name": "Kaiser Steel Corporation · March 1971 erection photograph reproduced by McCormac and Csernak",
+          "url": "https://api.pageplace.de/preview/DT0400.9786077079279_A43616529/preview-9786077079279_A43616529.pdf#page=48"
+        }
+      ],
+      "caption": "A three-storey steel truss around the base carried sideways loads into the lower frames.",
+      "detail": "The tubular truss spans floors 2 to 5. The tower was completed in 1972, and its first tenant, Crocker Bank, held an open house that November.",
+      "image_alt": "Artistic reconstruction of the Transamerica Pyramid under construction, with a lattice-boom crane beside the exposed steel frame and large diagonal truss members at its base.",
+      "artwork": {
+        "landscape": "assets/exhibits/transamerica-pyramid-frame-landscape.jpg",
+        "portrait": "assets/exhibits/transamerica-pyramid-frame-portrait.jpg",
+        "wide": "assets/exhibits/transamerica-pyramid-wide.jpg",
+        "standard": "assets/exhibits/transamerica-pyramid-standard.jpg"
+      }
     }
   ]
 }

@@ -73,12 +73,12 @@
       ]
     },
     {
-      "id": "mont-saint-michel-access-bridge",
-      "name": "Mont-Saint-Michel Access Bridge",
-      "location": "Mont-Saint-Michel, France",
-      "year": 2015,
-      "story": "Crews set individually sized precast deck slabs onto slender steel framing. Welded shear studs and cast-in-place joints made the concrete and steel act together. Pedestrians began using the bridge on 22 July 2014. The architect records completion of the access project in February 2015.",
-      "art_direction": "Use Figure 17 in the AFGC construction paper to reconstruct a slab being set on a steel span at low tide. Show the unfinished strip, shear studs or exposed reinforcement at the joint in the foreground, paired slender columns beneath and the island at the far end. Match the lifting equipment and site staging to the photograph. Preserve contrast in monochrome and quiet upper-right caption space.",
+      "id": "transamerica-pyramid",
+      "name": "Transamerica Pyramid",
+      "location": "San Francisco, United States",
+      "year": 1972,
+      "story": "Built around the tower perimeter between the second and fifth floors, a tubular steel space truss transferred lateral loads from the tapered upper frame through horizontal bracing into the first-story frames. The tower was completed in 1972. Its first tenant, Crocker Bank, held a public open house in November.",
+      "art_direction": "Use the floor and elevation drawings in the NIST-hosted study to reconstruct the exposed steel frame at the base before cladding. Show how the sloping perimeter diagonals meet the second-floor horizontal bracing. Check period construction photographs for the erection stage and lifting equipment. Keep the diagonal bays readable at display distance and reserve quiet sky at upper right.",
       "rating": {
         "recognition": 5,
         "visual_strength": 4,
@@ -95,20 +95,24 @@
       },
       "sources": [
         {
-          "name": "AFGC construction paper · Precast slab placement and composite joints",
-          "url": "https://www.afgc.asso.fr/app/uploads/2015/09/D-09-Pont-semi-integral-du-Mont-Saint-Michel.pdf"
+          "name": "US Geological Survey · Completion and tubular perimeter truss",
+          "url": "https://pubs.usgs.gov/of/1989/0568/report.pdf#page=10"
         },
         {
-          "name": "Schlaich Bergermann Partner · Slender steel supports and concrete deck",
-          "url": "https://www.sbp.de/fr/projet/ouvrage-dacces-du-mont-saint-michel/"
+          "name": "NIST NEHRP archive · Structural load path and frame drawings",
+          "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB83204339.pdf#page=141"
         },
         {
-          "name": "Dietmar Feichtinger Architectes · Access project completion",
-          "url": "https://feichtingerarchitects.com/les-projets/067_mont-saint-michel/"
+          "name": "San Francisco Board of Supervisors · Original construction and surviving base truss",
+          "url": "https://media.api.sf.gov/documents/r0246-26.pdf#page=1"
         },
         {
-          "name": "Le Monde · Pedestrian opening on 22 July 2014",
-          "url": "https://www.lemonde.fr/culture/article/2014/07/23/la-passerelle-du-mont-saint-michel-est-ouverte_4461458_3246.html"
+          "name": "San Francisco Chronicle · Dated construction photographs",
+          "url": "https://www.sfchronicle.com/oursf/article/Transamerica-Pyramid-sf-17154748.php"
+        },
+        {
+          "name": "San Francisco Chronicle · First tenant and 1972 public open house",
+          "url": "https://www.sfchronicle.com/projects/2022/sf-transamerica-pyramid/"
         }
       ]
     }

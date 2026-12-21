@@ -1178,6 +1178,47 @@
         "wide": "assets/exhibits/pont-du-gard-wide.jpg",
         "standard": "assets/exhibits/pont-du-gard-standard.jpg"
       }
+    },
+    {
+      "id": "mont-saint-michel-access-bridge",
+      "name": "Mont-Saint-Michel Access Bridge",
+      "location": "Mont-Saint-Michel, France",
+      "year": 2014,
+      "sources": [
+        {
+          "name": "AFGC construction paper · Precast slab placement and composite joints",
+          "url": "https://www.afgc.asso.fr/app/uploads/2015/09/D-09-Pont-semi-integral-du-Mont-Saint-Michel.pdf"
+        },
+        {
+          "name": "Schlaich Bergermann Partner · Slender steel supports and concrete deck",
+          "url": "https://www.sbp.de/fr/projet/ouvrage-dacces-du-mont-saint-michel/"
+        },
+        {
+          "name": "Dietmar Feichtinger Architectes · Access project completion",
+          "url": "https://feichtingerarchitects.com/les-projets/067_mont-saint-michel/"
+        },
+        {
+          "name": "Le Monde · Pedestrian opening on 22 July 2014",
+          "url": "https://www.lemonde.fr/culture/article/2014/07/23/la-passerelle-du-mont-saint-michel-est-ouverte_4461458_3246.html"
+        },
+        {
+          "name": "Construction BTP · Bridge handover and pedestrian opening",
+          "url": "https://www.constructionbtp.com/infrastructures/article/2014/07/22/94092/montsaintmichel-pontpasserelle-ouvert-public"
+        },
+        {
+          "name": "Swiss Institute of Steel Construction · Composite deck and official inauguration",
+          "url": "https://szs.ch/wp-content/uploads/2017-03_4_f_Pont-Passerelle-Mont-Saint-Michel.pdf"
+        }
+      ],
+      "caption": "Numbered precast slabs of different widths followed the curve of the steel bridge.",
+      "detail": "Welded studs and cast-in-place joints tied concrete to steel. Pedestrians first crossed in July 2014. The wider access project was completed in February 2015.",
+      "image_alt": "Artistic reconstruction of a crane lowering a precast concrete slab onto the low steel bridge across the tidal flats toward Mont-Saint-Michel.",
+      "artwork": {
+        "landscape": "assets/exhibits/mont-saint-michel-access-bridge-frame-landscape.jpg",
+        "portrait": "assets/exhibits/mont-saint-michel-access-bridge-frame-portrait.jpg",
+        "wide": "assets/exhibits/mont-saint-michel-access-bridge-wide.jpg",
+        "standard": "assets/exhibits/mont-saint-michel-access-bridge-standard.jpg"
+      }
     }
   ]
 }

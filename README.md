@@ -50,6 +50,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | TWA Flight Center | Steel-pipe shoring held the curved formwork for four concrete roof shells |
 | Temppeliaukio Church | Radial concrete beams carry the dome to a stone wall on bedrock |
 | Pont du Gard | Projecting masonry supported timber centering for the stone arches |
+| Mont-Saint-Michel Access Bridge | Fitting numbered precast slabs to the curving steel deck |
 
 ## Install BUILT
 

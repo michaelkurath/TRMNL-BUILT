@@ -73,19 +73,19 @@
       ]
     },
     {
-      "id": "vitra-fire-station",
-      "name": "Vitra Fire Station",
-      "location": "Weil am Rhein, Germany",
-      "year": 1993,
-      "story": "Crews cast the angular reinforced-concrete walls and canopy on site. A wall beam spanned 32 metres across the fire-engine bays and supported the projecting canopy. The fire station was completed in 1993 and later became an exhibition venue.",
-      "art_direction": "Use the architect’s sections and project description to reconstruct the garage canopy during formwork removal. Show the long exposed concrete wall beam and one supported section of the sharply angled canopy. Check archival evidence before choosing the temporary shoring and casting sequence. Preserve clear silhouettes in grayscale and quiet sky at upper right.",
+      "id": "lotus-temple",
+      "name": "Lotus Temple",
+      "location": "New Delhi, India",
+      "year": 1986,
+      "story": "Crews shaped the curved concrete petals in place with plywood moulds over timber ribs and steel staging. The contractor recorded completion on 30 September 1986. The temple was dedicated on 24 December 1986 and opened to the public on 1 January 1987.",
+      "art_direction": "Use the contractor’s construction photos to show a concrete petal beside a still-shuttered shell, with curved steel staging, timber ribs and narrow plywood panels visible. Follow the three sets of nine leaves and the documented erection sequence. Check the lifting equipment and staging against period photos. Keep the curved mould distinct in grayscale and leave quiet upper-right sky.",
       "rating": {
-        "recognition": 4,
-        "visual_strength": 4,
-        "story_strength": 4,
+        "recognition": 5,
+        "visual_strength": 5,
+        "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 22
+        "catalogue_fit": 4,
+        "total": 24
       },
       "review": {
         "fact_check": true,
@@ -95,16 +95,20 @@
       },
       "sources": [
         {
-          "name": "Vitra · 1993 fire station, casting on site and later exhibition use",
-          "url": "https://www.vitra.com/en-us/campus/architecture/architecture-fire-station"
+          "name": "ECC construction report · Shell construction, steel staging and September 1986 completion",
+          "url": "https://bahai-library.com/pdf/n/naharoy_et-al_lotus_concrete.pdf"
         },
         {
-          "name": "Zaha Hadid project description · Reinforced concrete, garage span and canopy",
-          "url": "https://webarchive.ars.electronica.art/en/archiv_files/19941/E1994a_064.pdf"
+          "name": "Bahá’í News · Contemporary interviews on plywood forms and concrete placement",
+          "url": "https://bahai.works/Bah%C3%A1%E2%80%99%C3%AD_News/Issue_648/Text"
         },
         {
-          "name": "Vitra Design Museum · Cast-in-place shell construction",
-          "url": "https://www.design-museum.de/en/information/vitra-campus.html"
+          "name": "Bahá’í News · December dedication and January public opening",
+          "url": "https://file.bahai.media/1/10/Baha%27i_News_671.pdf#page=7"
+        },
+        {
+          "name": "Institution of Civil Engineers · 27 concrete leaves and completed temple",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/lotus-temple"
         }
       ]
     }

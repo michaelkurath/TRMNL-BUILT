@@ -1264,6 +1264,43 @@
         "wide": "assets/exhibits/transamerica-pyramid-wide.jpg",
         "standard": "assets/exhibits/transamerica-pyramid-standard.jpg"
       }
+    },
+    {
+      "id": "vitra-fire-station",
+      "name": "Vitra Fire Station",
+      "location": "Weil am Rhein, Germany",
+      "year": 1993,
+      "sources": [
+        {
+          "name": "Vitra · 1993 fire station, casting on site and later exhibition use",
+          "url": "https://www.vitra.com/en-us/campus/architecture/architecture-fire-station"
+        },
+        {
+          "name": "Zaha Hadid project description · Reinforced concrete, garage span and canopy",
+          "url": "https://webarchive.ars.electronica.art/en/archiv_files/19941/E1994a_064.pdf"
+        },
+        {
+          "name": "Vitra Design Museum · Cast-in-place shell construction",
+          "url": "https://www.design-museum.de/en/information/vitra-campus.html"
+        },
+        {
+          "name": "Vitra Design Museum · On-site casting in custom formwork",
+          "url": "https://www.design-museum.de/de/informationen/der-vitra-campus.html"
+        },
+        {
+          "name": "Pritzker Architecture Prize monograph · Fire station photographs and 1991–93 project dates",
+          "url": "https://www.usmodernist.org/hadid-pritzker.pdf#page=27"
+        }
+      ],
+      "caption": "On-site casting gave the fire station its sharp concrete walls and projecting canopy.",
+      "detail": "A 32-metre wall beam spans the garage and entrance. The station was completed in 1993 and later became an exhibition venue.",
+      "image_alt": "Artistic reconstruction of Vitra Fire Station under construction, with timber formwork and temporary props beneath its sharply projecting concrete canopy.",
+      "artwork": {
+        "landscape": "assets/exhibits/vitra-fire-station-frame-landscape.jpg",
+        "portrait": "assets/exhibits/vitra-fire-station-frame-portrait.jpg",
+        "wide": "assets/exhibits/vitra-fire-station-wide.jpg",
+        "standard": "assets/exhibits/vitra-fire-station-standard.jpg"
+      }
     }
   ]
 }

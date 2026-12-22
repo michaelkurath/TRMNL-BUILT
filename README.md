@@ -51,6 +51,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Temppeliaukio Church | Radial concrete beams carry the dome to a stone wall on bedrock |
 | Pont du Gard | Projecting masonry supported timber centering for the stone arches |
 | Mont-Saint-Michel Access Bridge | Fitting numbered precast slabs to the curving steel deck |
+| Transamerica Pyramid | Transferring lateral loads through the three-storey perimeter truss |
 
 ## Install BUILT
 

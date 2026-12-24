@@ -1301,6 +1301,47 @@
         "wide": "assets/exhibits/vitra-fire-station-wide.jpg",
         "standard": "assets/exhibits/vitra-fire-station-standard.jpg"
       }
+    },
+    {
+      "id": "lotus-temple",
+      "name": "Lotus Temple",
+      "location": "New Delhi, India",
+      "year": 1986,
+      "sources": [
+        {
+          "name": "ECC construction report · Shell construction, steel staging and September 1986 completion",
+          "url": "https://bahai-library.com/pdf/n/naharoy_et-al_lotus_concrete.pdf"
+        },
+        {
+          "name": "Bahá’í News · Contemporary interviews on plywood forms and concrete placement",
+          "url": "https://bahai.works/Bah%C3%A1%E2%80%99%C3%AD_News/Issue_648/Text"
+        },
+        {
+          "name": "Bahá’í News · December dedication and January public opening",
+          "url": "https://file.bahai.media/1/10/Baha%27i_News_671.pdf#page=7"
+        },
+        {
+          "name": "Institution of Civil Engineers · 27 concrete leaves and completed temple",
+          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/lotus-temple"
+        },
+        {
+          "name": "The Bahá’í World · 1985 photograph of plywood back forms on an outer leaf",
+          "url": "https://bahai.media/File:Wood_frames_on_an_outer_leaf_being_covered_by_plywood_to_provide_a_back_form,_1985.png"
+        },
+        {
+          "name": "The Bahá’í World · Unfinished shells and site crane, January 1986",
+          "url": "https://bahai.media/File:A_model_of_the_Lotus_Temple_is_compared_with_the_actual_building_in_progress,_1986.png"
+        }
+      ],
+      "caption": "Crews cast the concrete petals in curved plywood forms built over timber ribs.",
+      "detail": "Steel staging supported the forms. The temple was completed in September 1986, dedicated in December and opened to the public in January 1987.",
+      "image_alt": "Artistic reconstruction of the Lotus Temple under construction, showing curved timber ribs, partial plywood formwork and steel staging beside cast concrete petals.",
+      "artwork": {
+        "landscape": "assets/exhibits/lotus-temple-frame-landscape.jpg",
+        "portrait": "assets/exhibits/lotus-temple-frame-portrait.jpg",
+        "wide": "assets/exhibits/lotus-temple-wide.jpg",
+        "standard": "assets/exhibits/lotus-temple-standard.jpg"
+      }
     }
   ]
 }

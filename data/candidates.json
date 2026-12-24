@@ -73,18 +73,18 @@
       ]
     },
     {
-      "id": "lotus-temple",
-      "name": "Lotus Temple",
-      "location": "New Delhi, India",
-      "year": 1986,
-      "story": "Crews shaped the curved concrete petals in place with plywood moulds over timber ribs and steel staging. The contractor recorded completion on 30 September 1986. The temple was dedicated on 24 December 1986 and opened to the public on 1 January 1987.",
-      "art_direction": "Use the contractor’s construction photos to show a concrete petal beside a still-shuttered shell, with curved steel staging, timber ribs and narrow plywood panels visible. Follow the three sets of nine leaves and the documented erection sequence. Check the lifting equipment and staging against period photos. Keep the curved mould distinct in grayscale and leave quiet upper-right sky.",
+      "id": "confederation-bridge",
+      "name": "Confederation Bridge",
+      "location": "Northumberland Strait, Canada",
+      "year": 1997,
+      "story": "Crews precast the bridge modules on shore and lifted them into place with the floating crane Svanen. On 19 November 1996 it set the last drop-in girder between piers 34 and 35, closing the crossing. A public walk preceded the official opening to traffic on 31 May 1997.",
+      "art_direction": "Use operator photographs and the erection report to reconstruct Svanen lowering the final short drop-in box girder between two completed cantilever ends. Match the crane gantry, spreader, girder profiles and support elevations to the archive. Show the remaining gap clearly above the water in grayscale and leave quiet upper-right sky.",
       "rating": {
-        "recognition": 5,
+        "recognition": 4,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 4,
+        "catalogue_fit": 5,
         "total": 24
       },
       "review": {
@@ -95,20 +95,20 @@
       },
       "sources": [
         {
-          "name": "ECC construction report · Shell construction, steel staging and September 1986 completion",
-          "url": "https://bahai-library.com/pdf/n/naharoy_et-al_lotus_concrete.pdf"
+          "name": "Confederation Bridge operator · Last drop-in girder and grand opening",
+          "url": "https://confederationbridge.com/wp-content/uploads/2024/11/Media-Insert-October-2018.pdf#page=4"
         },
         {
-          "name": "Bahá’í News · Contemporary interviews on plywood forms and concrete placement",
-          "url": "https://bahai.works/Bah%C3%A1%E2%80%99%C3%AD_News/Issue_648/Text"
+          "name": "VINCI Construction · Precast construction and project dates",
+          "url": "https://www.vinci-construction-projets.com/en/realisations/confederation-bridge/"
         },
         {
-          "name": "Bahá’í News · December dedication and January public opening",
-          "url": "https://file.bahai.media/1/10/Baha%27i_News_671.pdf#page=7"
+          "name": "Canadian Society for Civil Engineering · Precasting and Svanen erection",
+          "url": "https://cscehistory.ca/wp-content/uploads/docs/History%20Notes%20feb01.pdf#page=16"
         },
         {
-          "name": "Institution of Civil Engineers · 27 concrete leaves and completed temple",
-          "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/lotus-temple"
+          "name": "UPI archive · Public walk and first traffic",
+          "url": "https://www.upi.com/Archives/1997/05/31/Confederation-Bridge-officially-opens/6590865051200/"
         }
       ]
     }

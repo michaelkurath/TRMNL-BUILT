@@ -53,6 +53,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Mont-Saint-Michel Access Bridge | Fitting numbered precast slabs to the curving steel deck |
 | Transamerica Pyramid | Transferring lateral loads through the three-storey perimeter truss |
 | Vitra Fire Station | Casting the sharp concrete walls and projecting canopy on site |
+| Lotus Temple | Casting curved concrete petals in plywood forms shaped by timber ribs |
 
 ## Install BUILT
 

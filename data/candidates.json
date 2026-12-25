@@ -73,18 +73,18 @@
       ]
     },
     {
-      "id": "confederation-bridge",
-      "name": "Confederation Bridge",
-      "location": "Northumberland Strait, Canada",
-      "year": 1997,
-      "story": "Crews precast the bridge modules on shore and lifted them into place with the floating crane Svanen. On 19 November 1996 it set the last drop-in girder between piers 34 and 35, closing the crossing. A public walk preceded the official opening to traffic on 31 May 1997.",
-      "art_direction": "Use operator photographs and the erection report to reconstruct Svanen lowering the final short drop-in box girder between two completed cantilever ends. Match the crane gantry, spreader, girder profiles and support elevations to the archive. Show the remaining gap clearly above the water in grayscale and leave quiet upper-right sky.",
+      "id": "eden-project-biomes",
+      "name": "Eden Project Biomes",
+      "location": "Cornwall, United Kingdom",
+      "year": 2001,
+      "story": "Rope-access crews fitted lightweight ETFE foil cushions held in aluminium perimeter frames to the tubular steel domes. The contractor records cladding completion in September 2000. The completed biomes opened to visitors on 17 March 2001.",
+      "art_direction": "Use the MERO erection and cladding photographs to depict rope-access workers fitting an aluminium-framed ETFE cushion beside an open bay. Show the external hexagonal grid, inner triangulation and reflected light on installed cushions. Distinguish the steel and membrane in grayscale. Keep the upper right quiet for the Frame overlay.",
       "rating": {
-        "recognition": 4,
+        "recognition": 5,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 5,
+        "catalogue_fit": 4,
         "total": 24
       },
       "review": {
@@ -95,20 +95,20 @@
       },
       "sources": [
         {
-          "name": "Confederation Bridge operator · Last drop-in girder and grand opening",
-          "url": "https://confederationbridge.com/wp-content/uploads/2024/11/Media-Insert-October-2018.pdf#page=4"
+          "name": "Eden Project · Biome space frames and inflated ETFE layers",
+          "url": "https://www.edenproject.com/about-us/architecture"
         },
         {
-          "name": "VINCI Construction · Precast construction and project dates",
-          "url": "https://www.vinci-construction-projets.com/en/realisations/confederation-bridge/"
+          "name": "Tony Hunt and Tim Smit · Cushion frames and attachment to steel",
+          "url": "https://www.ingenia.org.uk/articles/how-an-eden-was-created-in-cornwall/"
         },
         {
-          "name": "Canadian Society for Civil Engineering · Precasting and Svanen erection",
-          "url": "https://cscehistory.ca/wp-content/uploads/docs/History%20Notes%20feb01.pdf#page=16"
+          "name": "MERO engineering team · Rope-access installation and cladding completion",
+          "url": "https://doc-developpement-durable.org/projet-paysager-Madagascar/projet-parc-attraction_Madagascar/catalogues/domes/The%20structural%20making%20of%20the%20Eden%20Domes.pdf#page=9"
         },
         {
-          "name": "UPI archive · Public walk and first traffic",
-          "url": "https://www.upi.com/Archives/1997/05/31/Confederation-Bridge-officially-opens/6590865051200/"
+          "name": "Eden Project annual review · Public opening in March 2001",
+          "url": "https://www.edenproject.com/sites/default/files/2021-06/annual-review-2006-07.pdf#page=37"
         }
       ]
     }

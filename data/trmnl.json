@@ -1342,6 +1342,47 @@
         "wide": "assets/exhibits/lotus-temple-wide.jpg",
         "standard": "assets/exhibits/lotus-temple-standard.jpg"
       }
+    },
+    {
+      "id": "confederation-bridge",
+      "name": "Confederation Bridge",
+      "location": "Northumberland Strait, Canada",
+      "year": 1997,
+      "sources": [
+        {
+          "name": "Confederation Bridge operator · Last drop-in girder and grand opening",
+          "url": "https://confederationbridge.com/wp-content/uploads/2024/11/Media-Insert-October-2018.pdf#page=4"
+        },
+        {
+          "name": "VINCI Construction · Precast construction and project dates",
+          "url": "https://www.vinci-construction-projets.com/en/realisations/confederation-bridge/"
+        },
+        {
+          "name": "Canadian Society for Civil Engineering · Precasting and Svanen erection",
+          "url": "https://cscehistory.ca/wp-content/uploads/docs/History%20Notes%20feb01.pdf#page=16"
+        },
+        {
+          "name": "UPI archive · Public walk and first traffic",
+          "url": "https://www.upi.com/Archives/1997/05/31/Confederation-Bridge-officially-opens/6590865051200/"
+        },
+        {
+          "name": "Confederation Bridge operator · Construction photos of Svanen and the open girder gaps",
+          "url": "https://www.confederationbridge.com/photo-gallery/"
+        },
+        {
+          "name": "Confederation Bridge operator · Svanen approaching the open main spans",
+          "url": "https://www.confederationbridge.com/wp-content/uploads/2024/11/c46.jpg"
+        }
+      ],
+      "caption": "The floating crane Svanen lowered a precast girder into the bridge’s final gap.",
+      "detail": "The last girder joined the cantilever spans on 19 November 1996. The completed bridge opened to traffic on 31 May 1997.",
+      "image_alt": "Artistic reconstruction of the floating gantry crane Svanen lowering a precast concrete girder into the gap between two cantilever spans of Confederation Bridge at night.",
+      "artwork": {
+        "landscape": "assets/exhibits/confederation-bridge-frame-landscape.jpg",
+        "portrait": "assets/exhibits/confederation-bridge-frame-portrait.jpg",
+        "wide": "assets/exhibits/confederation-bridge-wide.jpg",
+        "standard": "assets/exhibits/confederation-bridge-standard.jpg"
+      }
     }
   ]
 }

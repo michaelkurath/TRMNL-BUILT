@@ -55,6 +55,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Vitra Fire Station | Casting the sharp concrete walls and projecting canopy on site |
 | Lotus Temple | Casting curved concrete petals in plywood forms shaped by timber ribs |
 | Confederation Bridge | Closing the gap between cantilevers with a floating crane and precast girder |
+| Eden Project Biomes | Fitting lightweight ETFE cushions to the steel domes by rope access |
 
 ## Install BUILT
 

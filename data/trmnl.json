@@ -1383,6 +1383,43 @@
         "wide": "assets/exhibits/confederation-bridge-wide.jpg",
         "standard": "assets/exhibits/confederation-bridge-standard.jpg"
       }
+    },
+    {
+      "id": "eden-project-biomes",
+      "name": "Eden Project Biomes",
+      "location": "Cornwall, United Kingdom",
+      "year": 2001,
+      "sources": [
+        {
+          "name": "Eden Project · Biome space frames and inflated ETFE layers",
+          "url": "https://www.edenproject.com/about-us/architecture"
+        },
+        {
+          "name": "Tony Hunt and Tim Smit · Cushion frames and attachment to steel",
+          "url": "https://www.ingenia.org.uk/articles/how-an-eden-was-created-in-cornwall/"
+        },
+        {
+          "name": "MERO engineering team · Rope-access installation and cladding completion",
+          "url": "https://doc-developpement-durable.org/projet-paysager-Madagascar/projet-parc-attraction_Madagascar/catalogues/domes/The%20structural%20making%20of%20the%20Eden%20Domes.pdf#page=9"
+        },
+        {
+          "name": "Eden Project annual review · Public opening in March 2001",
+          "url": "https://www.edenproject.com/sites/default/files/2021-06/annual-review-2006-07.pdf#page=37"
+        },
+        {
+          "name": "MERO engineering team · Figure 14 photograph of rope-access cushion installation",
+          "url": "https://doc-developpement-durable.org/projet-paysager-Madagascar/projet-parc-attraction_Madagascar/catalogues/domes/The%20structural%20making%20of%20the%20Eden%20Domes.pdf#page=8"
+        }
+      ],
+      "caption": "Rope-access crews fitted lightweight ETFE foil cushions to the steel domes.",
+      "detail": "Aluminium frames held the cushions at the steel grid. Cladding finished in September 2000. The biomes opened to visitors on 17 March 2001.",
+      "image_alt": "Artistic reconstruction of rope-access installers fitting an ETFE cushion beside open steel bays on an Eden Project dome in the clay quarry.",
+      "artwork": {
+        "landscape": "assets/exhibits/eden-project-biomes-frame-landscape.jpg",
+        "portrait": "assets/exhibits/eden-project-biomes-frame-portrait.jpg",
+        "wide": "assets/exhibits/eden-project-biomes-wide.jpg",
+        "standard": "assets/exhibits/eden-project-biomes-standard.jpg"
+      }
     }
   ]
 }

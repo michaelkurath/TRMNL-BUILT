@@ -73,18 +73,18 @@
       ]
     },
     {
-      "id": "eden-project-biomes",
-      "name": "Eden Project Biomes",
-      "location": "Cornwall, United Kingdom",
-      "year": 2001,
-      "story": "Rope-access crews fitted lightweight ETFE foil cushions held in aluminium perimeter frames to the tubular steel domes. The contractor records cladding completion in September 2000. The completed biomes opened to visitors on 17 March 2001.",
-      "art_direction": "Use the MERO erection and cladding photographs to depict rope-access workers fitting an aluminium-framed ETFE cushion beside an open bay. Show the external hexagonal grid, inner triangulation and reflected light on installed cushions. Distinguish the steel and membrane in grayscale. Keep the upper right quiet for the Frame overlay.",
+      "id": "eads-bridge",
+      "name": "Eads Bridge",
+      "location": "St. Louis and East St. Louis, United States",
+      "year": 1874,
+      "story": "Crews extended the tubular steel half-arches from each pier, using stays suspended from temporary timber towers to support the cantilevers until closure. The completed bridge carried its first train on 9 June 1874 and was formally dedicated on 4 July 1874.",
+      "art_direction": "Use the Historic American Engineering Record and period illustrations to show opposing tubular steel half-arches projecting over the Mississippi with a visible gap between them. Trace the temporary stays back to the timber towers on the masonry piers. Match the four paired ribs across the width and leave quiet sky at upper right.",
       "rating": {
-        "recognition": 5,
+        "recognition": 4,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 4,
+        "catalogue_fit": 5,
         "total": 24
       },
       "review": {
@@ -95,20 +95,20 @@
       },
       "sources": [
         {
-          "name": "Eden Project · Biome space frames and inflated ETFE layers",
-          "url": "https://www.edenproject.com/about-us/architecture"
+          "name": "Library of Congress Historic American Engineering Record · Timber towers, stays and rail milestones",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mo/mo0300/mo0361/data/mo0361data.pdf#page=19"
         },
         {
-          "name": "Tony Hunt and Tim Smit · Cushion frames and attachment to steel",
-          "url": "https://www.ingenia.org.uk/articles/how-an-eden-was-created-in-cornwall/"
+          "name": "National Park Service register documentation · Tubular arch erection and July dedication",
+          "url": "https://mostateparks.com/sites/mostateparks/files/Eads%20Bridge.pdf#page=4"
         },
         {
-          "name": "MERO engineering team · Rope-access installation and cladding completion",
-          "url": "https://doc-developpement-durable.org/projet-paysager-Madagascar/projet-parc-attraction_Madagascar/catalogues/domes/The%20structural%20making%20of%20the%20Eden%20Domes.pdf#page=9"
+          "name": "Illinois State Museum · Arch erection and first rail crossing",
+          "url": "https://www.museum.state.il.us/RiverWeb/landings/Ambot/TECH/TECH17.htm"
         },
         {
-          "name": "Eden Project annual review · Public opening in March 2001",
-          "url": "https://www.edenproject.com/sites/default/files/2021-06/annual-review-2006-07.pdf#page=37"
+          "name": "ETH Zürich · Cantilever erection and period illustration",
+          "url": "https://concrete.ethz.ch/assets/brd/autographies/arch-bridges-2024-04-14_notes_inv.pdf#page=134"
         }
       ]
     }

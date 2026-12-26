@@ -1420,6 +1420,47 @@
         "wide": "assets/exhibits/eden-project-biomes-wide.jpg",
         "standard": "assets/exhibits/eden-project-biomes-standard.jpg"
       }
+    },
+    {
+      "id": "eads-bridge",
+      "name": "Eads Bridge",
+      "location": "St. Louis and East St. Louis, United States",
+      "year": 1874,
+      "sources": [
+        {
+          "name": "Library of Congress Historic American Engineering Record · Timber towers, stays and rail milestones",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mo/mo0300/mo0361/data/mo0361data.pdf#page=19"
+        },
+        {
+          "name": "National Park Service register documentation · Tubular arch erection and July dedication",
+          "url": "https://mostateparks.com/sites/mostateparks/files/Eads%20Bridge.pdf#page=4"
+        },
+        {
+          "name": "Illinois State Museum · Arch erection and first rail crossing",
+          "url": "https://www.museum.state.il.us/RiverWeb/landings/Ambot/TECH/TECH17.htm"
+        },
+        {
+          "name": "ETH Zürich · Cantilever erection and period illustration",
+          "url": "https://concrete.ethz.ch/assets/brd/autographies/arch-bridges-2024-04-14_notes_inv.pdf#page=134"
+        },
+        {
+          "name": "Missouri History Museum · September 1873 photograph of the west and centre arches",
+          "url": "https://commons.wikimedia.org/wiki/File:Eads_Bridge_construction._Erection_of_west_and_center_arches,_view_looking_northeast,_September_1873.jpg"
+        },
+        {
+          "name": "Historic American Engineering Record · First crossings and dedication",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mo/mo0300/mo0361/data/mo0361data.pdf#page=20"
+        }
+      ],
+      "caption": "Stays from temporary timber towers held the steel half-arches until crews joined them.",
+      "detail": "Cantilevering kept the river open to boats. In 1874, pedestrians crossed on 24 May, the first train on 9 June, and the bridge was dedicated on 4 July.",
+      "image_alt": "Artistic reconstruction of Eads Bridge under construction, with stays running from temporary timber towers to opposing steel half-arches above the Mississippi.",
+      "artwork": {
+        "landscape": "assets/exhibits/eads-bridge-frame-landscape.jpg",
+        "portrait": "assets/exhibits/eads-bridge-frame-portrait.jpg",
+        "wide": "assets/exhibits/eads-bridge-wide.jpg",
+        "standard": "assets/exhibits/eads-bridge-standard.jpg"
+      }
     }
   ]
 }

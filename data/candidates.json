@@ -73,18 +73,18 @@
       ]
     },
     {
-      "id": "eads-bridge",
-      "name": "Eads Bridge",
-      "location": "St. Louis and East St. Louis, United States",
-      "year": 1874,
-      "story": "Crews extended the tubular steel half-arches from each pier, using stays suspended from temporary timber towers to support the cantilevers until closure. The completed bridge carried its first train on 9 June 1874 and was formally dedicated on 4 July 1874.",
-      "art_direction": "Use the Historic American Engineering Record and period illustrations to show opposing tubular steel half-arches projecting over the Mississippi with a visible gap between them. Trace the temporary stays back to the timber towers on the masonry piers. Match the four paired ribs across the width and leave quiet sky at upper right.",
+      "id": "chrysler-building",
+      "name": "Chrysler Building",
+      "location": "New York City, United States",
+      "year": 1930,
+      "story": "The 185-foot spire arrived in five sections. Crews assembled it inside the crown and lifted it through the centre of the building by derrick in 1929. Tenants moved in from April 1930 and the formal opening followed on 27 May. The city landmark report distinguishes August 1930 practical completion from the 1932 Buildings Department record.",
+      "art_direction": "Use the 1930 Popular Science cutaway and archival construction photographs to show the assembled spire partly raised through the steel crown. Show the derrick and lifting route accurately, and keep the crown scaffolding and partially clad tiers recognisable. Reserve the upper-right sky for captions and test the hoist silhouette in monochrome.",
       "rating": {
-        "recognition": 4,
+        "recognition": 5,
         "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 5,
+        "catalogue_fit": 4,
         "total": 24
       },
       "review": {
@@ -95,20 +95,16 @@
       },
       "sources": [
         {
-          "name": "Library of Congress Historic American Engineering Record · Timber towers, stays and rail milestones",
-          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/mo/mo0300/mo0361/data/mo0361data.pdf#page=19"
+          "name": "NYC Landmarks Preservation Commission · Spire assembly, opening and completion milestones",
+          "url": "https://s-media.nyc.gov/agencies/lpc/lp/0996.pdf#page=3"
         },
         {
-          "name": "National Park Service register documentation · Tubular arch erection and July dedication",
-          "url": "https://mostateparks.com/sites/mostateparks/files/Eads%20Bridge.pdf#page=4"
+          "name": "Skyscraper Museum · Spire erection and contemporary cutaway",
+          "url": "https://www.skyscraper.org/ten-tops/"
         },
         {
-          "name": "Illinois State Museum · Arch erection and first rail crossing",
-          "url": "https://www.museum.state.il.us/RiverWeb/landings/Ambot/TECH/TECH17.htm"
-        },
-        {
-          "name": "ETH Zürich · Cantilever erection and period illustration",
-          "url": "https://concrete.ethz.ch/assets/brd/autographies/arch-bridges-2024-04-14_notes_inv.pdf#page=134"
+          "name": "Smarthistory · Interior assembly and hoist diagram",
+          "url": "https://smarthistory.org/van-alen-the-chrysler-building/"
         }
       ]
     }

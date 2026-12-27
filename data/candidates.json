@@ -73,19 +73,19 @@
       ]
     },
     {
-      "id": "chrysler-building",
-      "name": "Chrysler Building",
-      "location": "New York City, United States",
-      "year": 1930,
-      "story": "The 185-foot spire arrived in five sections. Crews assembled it inside the crown and lifted it through the centre of the building by derrick in 1929. Tenants moved in from April 1930 and the formal opening followed on 27 May. The city landmark report distinguishes August 1930 practical completion from the 1932 Buildings Department record.",
-      "art_direction": "Use the 1930 Popular Science cutaway and archival construction photographs to show the assembled spire partly raised through the steel crown. Show the derrick and lifting route accurately, and keep the crown scaffolding and partially clad tiers recognisable. Reserve the upper-right sky for captions and test the hoist silhouette in monochrome.",
+      "id": "kimbell-art-museum-kahn-building",
+      "name": "Kimbell Art Museum, Kahn Building",
+      "location": "Fort Worth, United States",
+      "year": 1972,
+      "story": "Crews placed steel tendons in the formwork for the cycloid concrete vaults and tightened them with hydraulic jacks after the concrete hardened. Post-tensioning helps each long vault carry the roof to four corner columns. The museum opened on 4 October 1972.",
+      "art_direction": "Show a hydraulic jack tightening a tendon at the end of an unclad concrete vault, with adjoining bays and the ridge skylight slot visible. Cross-check tendon paths and anchor locations against Komendant’s drawings before depicting the hardware. Keep the jack and anchorage readable in grayscale and leave quiet upper-right space in both Frame views.",
       "rating": {
-        "recognition": 5,
-        "visual_strength": 5,
+        "recognition": 4,
+        "visual_strength": 4,
         "story_strength": 5,
         "evidence_clarity": 5,
-        "catalogue_fit": 4,
-        "total": 24
+        "catalogue_fit": 5,
+        "total": 23
       },
       "review": {
         "fact_check": true,
@@ -95,16 +95,20 @@
       },
       "sources": [
         {
-          "name": "NYC Landmarks Preservation Commission · Spire assembly, opening and completion milestones",
-          "url": "https://s-media.nyc.gov/agencies/lpc/lp/0996.pdf#page=3"
+          "name": "Kimbell Art Museum · Cycloid vault structure and hydraulic post-tensioning",
+          "url": "https://kimbellart.org/content/kahn-building-detail"
         },
         {
-          "name": "Skyscraper Museum · Spire erection and contemporary cutaway",
-          "url": "https://www.skyscraper.org/ten-tops/"
+          "name": "University of North Texas archive · Tendon placement and August Komendant’s design",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc504059/m1/103/"
         },
         {
-          "name": "Smarthistory · Interior assembly and hoist diagram",
-          "url": "https://smarthistory.org/van-alen-the-chrysler-building/"
+          "name": "Kimbell Art Museum · Opening on 4 October 1972",
+          "url": "https://kimbellart.org/about/our-story"
+        },
+        {
+          "name": "Kimbell Art Museum · Completed Kahn building and skylights",
+          "url": "https://kimbellart.org/art-architecture/architecture/kahn-building"
         }
       ]
     }

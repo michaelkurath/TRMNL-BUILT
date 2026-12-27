@@ -1461,6 +1461,35 @@
         "wide": "assets/exhibits/eads-bridge-wide.jpg",
         "standard": "assets/exhibits/eads-bridge-standard.jpg"
       }
+    },
+    {
+      "id": "chrysler-building",
+      "name": "Chrysler Building",
+      "location": "New York City, United States",
+      "year": 1930,
+      "sources": [
+        {
+          "name": "NYC Landmarks Preservation Commission · Spire assembly, opening and completion milestones",
+          "url": "https://s-media.nyc.gov/agencies/lpc/lp/0996.pdf#page=3"
+        },
+        {
+          "name": "Skyscraper Museum · William Van Alen’s account and 1929 progress photographs",
+          "url": "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/chrysler.php"
+        },
+        {
+          "name": "Smarthistory · Interior assembly and hoist diagram",
+          "url": "https://smarthistory.org/van-alen-the-chrysler-building/"
+        }
+      ],
+      "caption": "Crews assembled the spire inside the crown and hoisted it through the top with a derrick.",
+      "detail": "Built from five sections and lifted in 1929. Tenants moved in from April 1930, the formal opening was 27 May, and the building was considered finished in August.",
+      "image_alt": "Artistic reconstruction of the Chrysler Building’s unfinished crown, with a steel derrick lifting the slender spire out through the centre.",
+      "artwork": {
+        "landscape": "assets/exhibits/chrysler-building-frame-landscape.jpg",
+        "portrait": "assets/exhibits/chrysler-building-frame-portrait.jpg",
+        "wide": "assets/exhibits/chrysler-building-wide.jpg",
+        "standard": "assets/exhibits/chrysler-building-standard.jpg"
+      }
     }
   ]
 }

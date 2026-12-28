@@ -1,38 +1,6 @@
 {
   "candidates": [
     {
-      "id": "thames-barrier",
-      "name": "Thames Barrier",
-      "location": "London, United Kingdom",
-      "year": 1984,
-      "story": "Engineers used gates that rotate up from the riverbed to block storm surges while leaving navigation spans clear when open. The barrier became operational in 1982 and officially opened in 1984.",
-      "art_direction": "Show a raised steel gate between two of the silver piers from a low river viewpoint so the gate profile is visible.",
-      "rating": {
-        "recognition": 4,
-        "visual_strength": 4,
-        "story_strength": 4,
-        "evidence_clarity": 5,
-        "catalogue_fit": 5,
-        "total": 22
-      },
-      "review": {
-        "fact_check": true,
-        "text_review": false,
-        "image_review": false,
-        "final_approval": false
-      },
-      "sources": [
-        {
-          "name": "The London Archives · Thames Barrier",
-          "url": "https://www.thelondonarchives.org/your-research/thames-barrier"
-        },
-        {
-          "name": "Environment Agency · Official opening anniversary",
-          "url": "https://www.gov.uk/government/news/the-thames-barrier-protecting-london-and-the-thames-estuary-for-40-years"
-        }
-      ]
-    },
-    {
       "id": "kansai-international-airport-terminal-1",
       "name": "Kansai International Airport Terminal 1",
       "location": "Osaka Bay, Japan",
@@ -109,6 +77,46 @@
         {
           "name": "Kimbell Art Museum · Completed Kahn building and skylights",
           "url": "https://kimbellart.org/art-architecture/architecture/kahn-building"
+        }
+      ]
+    },
+    {
+      "id": "rio-antirrio-bridge",
+      "name": "Rio–Antirrio Bridge",
+      "location": "Gulf of Corinth, Greece",
+      "year": 2004,
+      "story": "After towing the first concrete footing out of the dry dock, crews floated the partly built second footing into the entrance to serve as the dock gate. The completed foundations were towed out and sunk onto the prepared seabed. The bridge was completed in summer 2004 and formally inaugurated on 12 August.",
+      "art_direction": "Use the project team’s dry-dock plans and construction views to show the second circular concrete footing at the dock entrance, with temporary works and tow lines only where supported by references. Show dry dock and open water on opposing sides of the footing. Keep the round foundation legible in grayscale and leave quiet upper-right space in both Frame views.",
+      "rating": {
+        "recognition": 4,
+        "visual_strength": 4,
+        "story_strength": 5,
+        "evidence_clarity": 5,
+        "catalogue_fit": 5,
+        "total": 23
+      },
+      "review": {
+        "fact_check": true,
+        "text_review": false,
+        "image_review": false,
+        "final_approval": false
+      },
+      "sources": [
+        {
+          "name": "GEFYRA · Dock closure and foundation construction sequence",
+          "url": "https://gefyra.gr/en/bridge/Meleth-Kataskeuh/"
+        },
+        {
+          "name": "Alain Pecker · Foundation design and construction, dry-dock closure",
+          "url": "https://www.gefyra.gr/images/user/Publications/DFI2005_Pecker.pdf#page=11"
+        },
+        {
+          "name": "Institution of Civil Engineers · Completion and construction methods",
+          "url": "https://prod.ice.org.uk/areas-of-interest/buildings-and-structures/design-and-construction-of-rion-antirion"
+        },
+        {
+          "name": "GEFYRA · Formal inauguration",
+          "url": "https://www.gefyra.gr/en/bridge/Ena-Megalo-Orama/"
         }
       ]
     }

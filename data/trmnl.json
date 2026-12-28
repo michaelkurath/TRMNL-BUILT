@@ -1490,6 +1490,51 @@
         "wide": "assets/exhibits/chrysler-building-wide.jpg",
         "standard": "assets/exhibits/chrysler-building-standard.jpg"
       }
+    },
+    {
+      "id": "thames-barrier",
+      "name": "Thames Barrier",
+      "location": "London, United Kingdom",
+      "year": 1984,
+      "sources": [
+        {
+          "name": "The London Archives · Thames Barrier",
+          "url": "https://www.thelondonarchives.org/your-research/thames-barrier"
+        },
+        {
+          "name": "Environment Agency · Official opening anniversary",
+          "url": "https://www.gov.uk/government/news/the-thames-barrier-protecting-london-and-the-thames-estuary-for-40-years"
+        },
+        {
+          "name": "Structural Steel Design Awards · Gate geometry, barge transport and tandem crane lifts",
+          "url": "https://steelconstruction.info/upload/Wiki-Files/e/ec/1983_-_Thames_Barrier_Rising_Sector_Gates.pdf"
+        },
+        {
+          "name": "Rendel · Pier pivots and recessed sills",
+          "url": "https://www.rendel-ltd.com/portfolio/thames-barrier/"
+        },
+        {
+          "name": "European Commission port study · Gate transport and floating crane installation",
+          "url": "https://transport.ec.europa.eu/system/files/2016-09/2013-01-08-ec-port-labour-study-vol2.pdf#page=894"
+        },
+        {
+          "name": "Worshipful Company of Engineers · Graham Owens’s account and photograph of the tandem lift",
+          "url": "https://www.engineerscompany.org.uk/wp-content/uploads/2016/05/Swordsman-46-72-dpi.pdf#page=11"
+        },
+        {
+          "name": "UK Parliament · First flood-defence closure",
+          "url": "https://hansard.parliament.uk/commons/2004-10-25/debates/5f859134-e8c0-45e1-a2e1-ebfc97a0dce8/ThamesBarrier"
+        }
+      ],
+      "caption": "Two floating cranes lifted the curved steel gate spans into place.",
+      "detail": "The spans arrived by barge from Teesside. The barrier became operational in 1982, first closed against a surge in 1983 and officially opened in 1984.",
+      "image_alt": "Artistic reconstruction of two floating cranes suspending a curved steel gate between concrete piers at the Thames Barrier.",
+      "artwork": {
+        "landscape": "assets/exhibits/thames-barrier-frame-landscape.jpg",
+        "portrait": "assets/exhibits/thames-barrier-frame-portrait.jpg",
+        "wide": "assets/exhibits/thames-barrier-wide.jpg",
+        "standard": "assets/exhibits/thames-barrier-standard.jpg"
+      }
     }
   ]
 }

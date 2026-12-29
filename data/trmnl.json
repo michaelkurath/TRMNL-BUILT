@@ -1535,6 +1535,47 @@
         "wide": "assets/exhibits/thames-barrier-wide.jpg",
         "standard": "assets/exhibits/thames-barrier-standard.jpg"
       }
+    },
+    {
+      "id": "rio-antirrio-bridge",
+      "name": "Rio–Antirrio Bridge",
+      "location": "Gulf of Corinth, Greece",
+      "year": 2004,
+      "sources": [
+        {
+          "name": "GEFYRA · Dock closure and foundation construction sequence",
+          "url": "https://gefyra.gr/en/bridge/Meleth-Kataskeuh/"
+        },
+        {
+          "name": "Alain Pecker · Foundation design and construction, dry-dock closure",
+          "url": "https://www.gefyra.gr/images/user/Publications/DFI2005_Pecker.pdf#page=11"
+        },
+        {
+          "name": "Institution of Civil Engineers · Completion and construction methods",
+          "url": "https://prod.ice.org.uk/areas-of-interest/buildings-and-structures/design-and-construction-of-rion-antirion"
+        },
+        {
+          "name": "GEFYRA · Formal inauguration",
+          "url": "https://www.gefyra.gr/en/bridge/Ena-Megalo-Orama/"
+        },
+        {
+          "name": "Combault, Morand and Pecker · Dry-dock seal and construction photographs",
+          "url": "https://www.researchgate.net/profile/A-Pecker/publication/245555011_Rion-Antirion_Bridge_Greece_-_Concept_Design_and_Construction/links/5c61ad8192851c48a9cd36c8/Rion-Antirion-Bridge-Greece-Concept-Design-and-Construction.pdf#page=5"
+        },
+        {
+          "name": "VINCI 2004 annual report · Inauguration and traffic opening",
+          "url": "https://www.vinci.com/publi/vinci/vinci-geschaftsbericht-2004.pdf#page=31"
+        }
+      ],
+      "caption": "A partly built bridge footing doubled as the gate of its own dry dock.",
+      "detail": "Crews floated the footing to the dock mouth, sank it and sealed it with sheet piles. The completed bridge was inaugurated on 12 August 2004.",
+      "image_alt": "Artistic reconstruction of a round concrete bridge footing and temporary steel wings closing the mouth of a drained dock on the Gulf of Corinth.",
+      "artwork": {
+        "landscape": "assets/exhibits/rio-antirrio-bridge-frame-landscape.jpg",
+        "portrait": "assets/exhibits/rio-antirrio-bridge-frame-portrait.jpg",
+        "wide": "assets/exhibits/rio-antirrio-bridge-wide.jpg",
+        "standard": "assets/exhibits/rio-antirrio-bridge-standard.jpg"
+      }
     }
   ]
 }

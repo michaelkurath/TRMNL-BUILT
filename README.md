@@ -59,6 +59,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Eads Bridge | Holding the advancing steel half-arches with temporary towers and stays |
 | Chrysler Building | Assembling the spire inside the crown and hoisting it through the top |
 | Thames Barrier | Lifting Teesside-built steel gate spans with two floating cranes |
+| Rio–Antirrio Bridge | Reusing a partly built pylon footing as the dry-dock gate |
 
 ## Install BUILT
 

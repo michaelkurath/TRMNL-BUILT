@@ -81,19 +81,19 @@
       ]
     },
     {
-      "id": "rio-antirrio-bridge",
-      "name": "Rio–Antirrio Bridge",
-      "location": "Gulf of Corinth, Greece",
-      "year": 2004,
-      "story": "After towing the first concrete footing out of the dry dock, crews floated the partly built second footing into the entrance to serve as the dock gate. The completed foundations were towed out and sunk onto the prepared seabed. The bridge was completed in summer 2004 and formally inaugurated on 12 August.",
-      "art_direction": "Use the project team’s dry-dock plans and construction views to show the second circular concrete footing at the dock entrance, with temporary works and tow lines only where supported by references. Show dry dock and open water on opposing sides of the footing. Keep the round foundation legible in grayscale and leave quiet upper-right space in both Frame views.",
+      "id": "drogden-tunnel",
+      "name": "Drogden Tunnel, Øresund Link",
+      "location": "Øresund, Denmark",
+      "year": 2000,
+      "story": "Crews cast 20 concrete tunnel elements onshore and sealed them with temporary bulkheads. The elements were floated out and lowered into a dredged trench beneath the Drogden shipping channel. The final metre was cast and the first car passed through the tunnel on 16 March 1999. The Øresund Link was inaugurated on 1 July 2000.",
+      "art_direction": "Reconstruct one sealed concrete element being lowered into the dredged trench. Use the tunnel contractor’s plans and photographs to verify the lowering pontoons, ballast system, rigging, and rectangular cross-section. Use a clearly interpretive water cutaway only if it helps explain the descent. Keep the element readable in grayscale and leave quiet upper-right space in both Frame views.",
       "rating": {
         "recognition": 4,
-        "visual_strength": 4,
+        "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 5,
-        "total": 23
+        "total": 24
       },
       "review": {
         "fact_check": true,
@@ -103,20 +103,20 @@
       },
       "sources": [
         {
-          "name": "GEFYRA · Dock closure and foundation construction sequence",
-          "url": "https://gefyra.gr/en/bridge/Meleth-Kataskeuh/"
+          "name": "Øresundsbron · First immersion, tunnel completion and link inauguration",
+          "url": "https://www.oresundsbron.com/en/about-oresundsbron/about-us/history/historical-milestones"
         },
         {
-          "name": "Alain Pecker · Foundation design and construction, dry-dock closure",
-          "url": "https://www.gefyra.gr/images/user/Publications/DFI2005_Pecker.pdf#page=11"
+          "name": "Øresund Tunnel Contractors · Element fabrication and launching",
+          "url": "https://www.e-periodica.ch/cntmng?pid=bse-re-003%3A1998%3A78%3A%3A400"
         },
         {
-          "name": "Institution of Civil Engineers · Completion and construction methods",
-          "url": "https://prod.ice.org.uk/areas-of-interest/buildings-and-structures/design-and-construction-of-rion-antirion"
+          "name": "PERI · Formwork and the temporary bulkheads",
+          "url": "https://www.peri.se/projekt/oresund.html"
         },
         {
-          "name": "GEFYRA · Formal inauguration",
-          "url": "https://www.gefyra.gr/en/bridge/Ena-Megalo-Orama/"
+          "name": "Danish Technological Institute · Element geometry and dredged trench",
+          "url": "https://www.dti.dk/_root/media/Artikel%20Concrete%20for%20the%20Oresund%20Tunnel_1997%281%29.pdf#page=3"
         }
       ]
     }

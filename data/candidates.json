@@ -81,19 +81,19 @@
       ]
     },
     {
-      "id": "drogden-tunnel",
-      "name": "Drogden Tunnel, Øresund Link",
-      "location": "Øresund, Denmark",
-      "year": 2000,
-      "story": "Crews cast 20 concrete tunnel elements onshore and sealed them with temporary bulkheads. The elements were floated out and lowered into a dredged trench beneath the Drogden shipping channel. The final metre was cast and the first car passed through the tunnel on 16 March 1999. The Øresund Link was inaugurated on 1 July 2000.",
-      "art_direction": "Reconstruct one sealed concrete element being lowered into the dredged trench. Use the tunnel contractor’s plans and photographs to verify the lowering pontoons, ballast system, rigging, and rectangular cross-section. Use a clearly interpretive water cutaway only if it helps explain the descent. Keep the element readable in grayscale and leave quiet upper-right space in both Frame views.",
+      "id": "stuttgart-tv-tower",
+      "name": "Stuttgart TV Tower",
+      "location": "Stuttgart, Germany",
+      "year": 1956,
+      "story": "Crews poured the tapering reinforced-concrete shaft in 2.5-metre lifts using climbing steel forms. Screw mechanisms adjusted the forms as the shaft narrowed. Television transmission started on 29 October 1955, and the completed tower officially opened on 5 February 1956.",
+      "art_direction": "Use period construction photographs to reconstruct the unfinished concrete shaft with the circular climbing platform, steel form panels and adjustment screws above the latest concrete lift. Keep the taper and working platform legible in grayscale and leave upper-right caption space for both Frame views.",
       "rating": {
         "recognition": 4,
-        "visual_strength": 5,
+        "visual_strength": 4,
         "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 5,
-        "total": 24
+        "total": 23
       },
       "review": {
         "fact_check": true,
@@ -103,20 +103,20 @@
       },
       "sources": [
         {
-          "name": "Øresundsbron · First immersion, tunnel completion and link inauguration",
-          "url": "https://www.oresundsbron.com/en/about-oresundsbron/about-us/history/historical-milestones"
+          "name": "UNESCO tentative list · Taper, screw adjustments and 2.5-metre lifts",
+          "url": "https://whc.unesco.org/en/tentativelists/6728"
         },
         {
-          "name": "Øresund Tunnel Contractors · Element fabrication and launching",
-          "url": "https://www.e-periodica.ch/cntmng?pid=bse-re-003%3A1998%3A78%3A%3A400"
+          "name": "Schweizerische Bauzeitung, 1956 · Heine climbing formwork",
+          "url": "https://www.e-periodica.ch/cntmng?pid=sbz-002%3A1956%3A74%3A%3A524#page=2"
         },
         {
-          "name": "PERI · Formwork and the temporary bulkheads",
-          "url": "https://www.peri.se/projekt/oresund.html"
+          "name": "SWR · First transmission and formal opening",
+          "url": "https://www.fernsehturm-stuttgart.de/entstehung-entwicklung"
         },
         {
-          "name": "Danish Technological Institute · Element geometry and dredged trench",
-          "url": "https://www.dti.dk/_root/media/Artikel%20Concrete%20for%20the%20Oresund%20Tunnel_1997%281%29.pdf#page=3"
+          "name": "Gustav Epple · Contractor account of construction and opening",
+          "url": "https://gustav-epple.de/am-5-februar-1956-wurde-der-stuttgarter-fernsehturm-offiziell-eroeffnet/"
         }
       ]
     }

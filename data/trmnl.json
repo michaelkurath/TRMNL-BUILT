@@ -1576,6 +1576,47 @@
         "wide": "assets/exhibits/rio-antirrio-bridge-wide.jpg",
         "standard": "assets/exhibits/rio-antirrio-bridge-standard.jpg"
       }
+    },
+    {
+      "id": "drogden-tunnel",
+      "name": "Drogden Tunnel, Øresund Link",
+      "location": "Øresund, Denmark",
+      "year": 2000,
+      "sources": [
+        {
+          "name": "Øresundsbron · First immersion, tunnel completion and link inauguration",
+          "url": "https://www.oresundsbron.com/en/about-oresundsbron/about-us/history/historical-milestones"
+        },
+        {
+          "name": "Øresund Tunnel Contractors · Element fabrication and launching",
+          "url": "https://www.e-periodica.ch/cntmng?pid=bse-re-003%3A1998%3A78%3A%3A400"
+        },
+        {
+          "name": "PERI · Formwork and the temporary bulkheads",
+          "url": "https://www.peri.se/projekt/oresund.html"
+        },
+        {
+          "name": "Danish Technological Institute · Element geometry and dredged trench",
+          "url": "https://www.dti.dk/_root/media/Artikel%20Concrete%20for%20the%20Oresund%20Tunnel_1997%281%29.pdf#page=3"
+        },
+        {
+          "name": "Danish Technological Institute · Ballast, pontoons and immersion sequence",
+          "url": "https://www.dti.dk/_/media/Artikel%20Concrete%20for%20the%20Oresund%20Tunnel_1997%281%29.pdf#page=18"
+        },
+        {
+          "name": "Femern and Sund & Bælt · Photograph of the tunnel element and pontoons",
+          "url": "https://danskbetonforening.dk/media/011dqdl4/femern_baelt_link.pdf#page=28"
+        }
+      ],
+      "caption": "Floating pontoons lowered sealed concrete tunnel sections into a trench on the seabed.",
+      "detail": "Crews immersed 20 sections. The last metre was cast and the first car passed through in March 1999. The Øresund Link was inaugurated on 1 July 2000.",
+      "image_alt": "Artistic reconstruction revealing a submerged concrete tunnel section below two immersion pontoons and above a dredged trench in the Øresund seabed.",
+      "artwork": {
+        "landscape": "assets/exhibits/drogden-tunnel-frame-landscape.jpg",
+        "portrait": "assets/exhibits/drogden-tunnel-frame-portrait.jpg",
+        "wide": "assets/exhibits/drogden-tunnel-wide.jpg",
+        "standard": "assets/exhibits/drogden-tunnel-standard.jpg"
+      }
     }
   ]
 }

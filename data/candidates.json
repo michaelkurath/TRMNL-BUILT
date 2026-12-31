@@ -81,19 +81,19 @@
       ]
     },
     {
-      "id": "stuttgart-tv-tower",
-      "name": "Stuttgart TV Tower",
-      "location": "Stuttgart, Germany",
-      "year": 1956,
-      "story": "Crews poured the tapering reinforced-concrete shaft in 2.5-metre lifts using climbing steel forms. Screw mechanisms adjusted the forms as the shaft narrowed. Television transmission started on 29 October 1955, and the completed tower officially opened on 5 February 1956.",
-      "art_direction": "Use period construction photographs to reconstruct the unfinished concrete shaft with the circular climbing platform, steel form panels and adjustment screws above the latest concrete lift. Keep the taper and working platform legible in grayscale and leave upper-right caption space for both Frame views.",
+      "id": "chillon-viaducts",
+      "name": "Chillon Viaducts",
+      "location": "Vaud, Switzerland",
+      "year": 1969,
+      "story": "Crews used a 125-metre travelling steel truss to place precast concrete box segments for the twin viaducts above Lake Geneva. They extended the decks in successive cantilevers and post-tensioned the segments together. Construction ran from 1966 to 1969, when the viaducts opened to traffic. The lakeside deck was scheduled for limited Sunday traffic in April 1969.",
+      "art_direction": "Use FEDRO’s historic construction photograph and box-girder cross-section to show one precast segment hanging from the travelling truss beside a growing cantilever. Show the twin alignments on the wooded slope above Lake Geneva. Check the period gantry and lifting gear, keep the suspended segment clear in grayscale and reserve upper-right caption space in both Frame views.",
       "rating": {
         "recognition": 4,
-        "visual_strength": 4,
+        "visual_strength": 5,
         "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 5,
-        "total": 23
+        "total": 24
       },
       "review": {
         "fact_check": true,
@@ -103,20 +103,20 @@
       },
       "sources": [
         {
-          "name": "UNESCO tentative list · Taper, screw adjustments and 2.5-metre lifts",
-          "url": "https://whc.unesco.org/en/tentativelists/6728"
+          "name": "AFGC and FEDRO · Construction period, launching truss and precast box segments",
+          "url": "https://www.afgc.asso.fr/app/uploads/2016/10/pages-53-56.pdf#page=2"
         },
         {
-          "name": "Schweizerische Bauzeitung, 1956 · Heine climbing formwork",
-          "url": "https://www.e-periodica.ch/cntmng?pid=sbz-002%3A1956%3A74%3A%3A524#page=2"
+          "name": "FHWA · Travelling erection truss and post-tensioning",
+          "url": "https://highways.dot.gov/media/153871#page=15"
         },
         {
-          "name": "SWR · First transmission and formal opening",
-          "url": "https://www.fernsehturm-stuttgart.de/entstehung-entwicklung"
+          "name": "FEDRO · Opening to traffic in 1969",
+          "url": "https://a9-vennes-villeneuve.ofrou.ch/index8931.html?aid=97"
         },
         {
-          "name": "Gustav Epple · Contractor account of construction and opening",
-          "url": "https://gustav-epple.de/am-5-februar-1956-wurde-der-stuttgarter-fernsehturm-offiziell-eroeffnet/"
+          "name": "Gazette de Lausanne · Announced April 1969 traffic on the lakeside deck",
+          "url": "https://doc.rero.ch/record/133147/files/1969-04-19.pdf#page=6"
         }
       ]
     }

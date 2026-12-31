@@ -60,6 +60,7 @@ Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy 
 | Chrysler Building | Assembling the spire inside the crown and hoisting it through the top |
 | Thames Barrier | Lifting Teesside-built steel gate spans with two floating cranes |
 | Rio–Antirrio Bridge | Reusing a partly built pylon footing as the dry-dock gate |
+| Drogden Tunnel, Øresund Link | Lowering sealed concrete tunnel sections into a dredged seabed trench |
 
 ## Install BUILT
 

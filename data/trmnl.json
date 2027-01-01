@@ -1617,6 +1617,43 @@
         "wide": "assets/exhibits/drogden-tunnel-wide.jpg",
         "standard": "assets/exhibits/drogden-tunnel-standard.jpg"
       }
+    },
+    {
+      "id": "stuttgart-tv-tower",
+      "name": "Stuttgart TV Tower",
+      "location": "Stuttgart, Germany",
+      "year": 1956,
+      "sources": [
+        {
+          "name": "UNESCO tentative list · Taper, screw adjustments and 2.5-metre lifts",
+          "url": "https://whc.unesco.org/en/tentativelists/6728"
+        },
+        {
+          "name": "Schweizerische Bauzeitung, 1956 · Heine climbing formwork",
+          "url": "https://www.e-periodica.ch/cntmng?pid=sbz-002%3A1956%3A74%3A%3A524#page=2"
+        },
+        {
+          "name": "SWR · First transmission and formal opening",
+          "url": "https://www.fernsehturm-stuttgart.de/entstehung-entwicklung"
+        },
+        {
+          "name": "Gustav Epple · Contractor account of construction and opening",
+          "url": "https://gustav-epple.de/am-5-februar-1956-wurde-der-stuttgarter-fernsehturm-offiziell-eroeffnet/"
+        },
+        {
+          "name": "Leonhard Wett · 1954 photograph of shaft construction, CC BY 3.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Stuttgarter_Fernsehturm_-_Turmschaftbau.jpg"
+        }
+      ],
+      "caption": "Screws adjusted the climbing steel forms to fit the tapering concrete shaft.",
+      "detail": "Steel forms rose in 2.5-metre steps. TV broadcasts began on 29 October 1955, before the completed tower’s official opening on 5 February 1956.",
+      "image_alt": "Artistic reconstruction of workers on a narrow circular platform around the steel climbing forms at the top of Stuttgart TV Tower’s unfinished concrete shaft.",
+      "artwork": {
+        "landscape": "assets/exhibits/stuttgart-tv-tower-frame-landscape.jpg",
+        "portrait": "assets/exhibits/stuttgart-tv-tower-frame-portrait.jpg",
+        "wide": "assets/exhibits/stuttgart-tv-tower-wide.jpg",
+        "standard": "assets/exhibits/stuttgart-tv-tower-standard.jpg"
+      }
     }
   ]
 }

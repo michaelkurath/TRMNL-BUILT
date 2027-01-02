@@ -81,15 +81,15 @@
       ]
     },
     {
-      "id": "chillon-viaducts",
-      "name": "Chillon Viaducts",
-      "location": "Vaud, Switzerland",
-      "year": 1969,
-      "story": "Crews used a 125-metre travelling steel truss to place precast concrete box segments for the twin viaducts above Lake Geneva. They extended the decks in successive cantilevers and post-tensioned the segments together. Construction ran from 1966 to 1969, when the viaducts opened to traffic. The lakeside deck was scheduled for limited Sunday traffic in April 1969.",
-      "art_direction": "Use FEDRO’s historic construction photograph and box-girder cross-section to show one precast segment hanging from the travelling truss beside a growing cantilever. Show the twin alignments on the wooded slope above Lake Geneva. Check the period gantry and lifting gear, keep the suspended segment clear in grayscale and reserve upper-right caption space in both Frame views.",
+      "id": "pantheon-rome",
+      "name": "Pantheon, Rome",
+      "location": "Rome, Italy",
+      "year": 125,
+      "story": "The builders used lighter concrete aggregate higher in the unreinforced dome, with lightweight volcanic stone near the oculus. This reduced the weight of the upper dome. Italy’s Ministry of Culture dates the surviving reconstruction to 118–125 CE. The date is approximate, and the earlier Pantheon of Agrippa was a different building.",
+      "art_direction": "Reconstruct the dome nearing the oculus, with brick-faced lower structure and workers placing rough lightweight volcanic aggregate near the upper edge. Use measured sections for dome thickness, stepped outer rings and oculus. Treat temporary timberwork as interpretive where evidence is uncertain. Keep the light aggregate and masonry surfaces visually distinct in grayscale and leave quiet upper-right caption space.",
       "rating": {
-        "recognition": 4,
-        "visual_strength": 5,
+        "recognition": 5,
+        "visual_strength": 4,
         "story_strength": 5,
         "evidence_clarity": 5,
         "catalogue_fit": 5,
@@ -103,20 +103,16 @@
       },
       "sources": [
         {
-          "name": "AFGC and FEDRO · Construction period, launching truss and precast box segments",
-          "url": "https://www.afgc.asso.fr/app/uploads/2016/10/pages-53-56.pdf#page=2"
+          "name": "Italian Ministry of Culture · Surviving building chronology and dome dimensions",
+          "url": "https://direzionemuseiroma.cultura.gov.it/en/pantheon/"
         },
         {
-          "name": "FHWA · Travelling erection truss and post-tensioning",
-          "url": "https://highways.dot.gov/media/153871#page=15"
+          "name": "Smarthistory · Graded concrete and low-density scoria near the top",
+          "url": "https://smarthistory.org/the-pantheon/"
         },
         {
-          "name": "FEDRO · Opening to traffic in 1969",
-          "url": "https://a9-vennes-villeneuve.ofrou.ch/index8931.html?aid=97"
-        },
-        {
-          "name": "Gazette de Lausanne · Announced April 1969 traffic on the lakeside deck",
-          "url": "https://doc.rero.ch/record/133147/files/1969-04-19.pdf#page=6"
+          "name": "Roman Architecture · Graded aggregates and upper dome",
+          "url": "https://ebrary.net/287034/environment/trajan_hadrian"
         }
       ]
     }

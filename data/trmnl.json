@@ -1654,6 +1654,43 @@
         "wide": "assets/exhibits/stuttgart-tv-tower-wide.jpg",
         "standard": "assets/exhibits/stuttgart-tv-tower-standard.jpg"
       }
+    },
+    {
+      "id": "chillon-viaducts",
+      "name": "Chillon Viaducts",
+      "location": "Vaud, Switzerland",
+      "year": 1969,
+      "sources": [
+        {
+          "name": "AFGC and FEDRO · Construction period, launching truss and precast box segments",
+          "url": "https://www.afgc.asso.fr/app/uploads/2016/10/pages-53-56.pdf#page=2"
+        },
+        {
+          "name": "FHWA · Travelling erection truss and post-tensioning",
+          "url": "https://highways.dot.gov/media/153871#page=15"
+        },
+        {
+          "name": "FEDRO · Opening to traffic in 1969",
+          "url": "https://a9-vennes-villeneuve.ofrou.ch/index8931.html?aid=97"
+        },
+        {
+          "name": "Gazette de Lausanne · Announced April 1969 traffic on the lakeside deck",
+          "url": "https://doc.rero.ch/record/133147/files/1969-04-19.pdf#page=6"
+        },
+        {
+          "name": "Swiss Federal Roads Office · Archival photograph of the truss and suspended segment",
+          "url": "https://confjeri.ch/wp-content/uploads/JERI-2014-Solution-innovante-pour-le-renforcement-du-viaduc-de-Chillon_Cuennet.pdf#page=5"
+        }
+      ],
+      "caption": "A travelling truss lowered precast concrete segments into place at the cantilever tips.",
+      "detail": "Crews post-tensioned the segments together as the twin decks advanced above Lake Geneva. The viaducts opened to traffic in 1969.",
+      "image_alt": "Artistic reconstruction of an orange travelling erection truss holding a precast concrete box segment at the unfinished edge of a Chillon viaduct.",
+      "artwork": {
+        "landscape": "assets/exhibits/chillon-viaducts-frame-landscape.jpg",
+        "portrait": "assets/exhibits/chillon-viaducts-frame-portrait.jpg",
+        "wide": "assets/exhibits/chillon-viaducts-wide.jpg",
+        "standard": "assets/exhibits/chillon-viaducts-standard.jpg"
+      }
     }
   ]
 }
